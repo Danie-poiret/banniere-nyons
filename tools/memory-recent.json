@@ -3067,11 +3067,11 @@
       "city": "Marseille",
       "department": "Bouches-du-Rhône",
       "datePublished": "2026-11-29",
-      "title": "Marseille : La Castellane autrefois, les premiers commerces, les écoles et les souvenirs du quartier de Zidane",
-      "summary": "Retrouvez La Castellane à Marseille, ses premiers habitants, les commerces, les écoles en préfabriqué, les collines et l'enfance de Zinédine Zidane.",
+      "title": "Marseille : La Castellane autrefois, les premiers commerces, les écoles et les souvenirs du quartier où a grandi Zinédine Zidane",
+      "summary": "Retrouvez La Castellane des années 1970, ses anciens commerces, ses instituteurs, les jeux dans les collines et l'enfance marseillaise de Zinédine Zidane.",
       "image": {
-        "src": "/assets/photos/marseille-castellane-immeubles-collines-carte-postale-la-cigogne.png",
-        "alt": "Carte postale ancienne en couleurs de La Castellane à Marseille, avec ses immeubles blancs, sa tour, les pins et les collines encore peu construites.",
+        "src": "/assets/photos/marseille-castellane-annees-1970-verduron-carte-postale-la-cigogne.png",
+        "alt": "Ancienne carte postale en couleurs de La Castellane à Marseille au début des années 1970, avec ses immeubles blancs, sa tour et les collines du Verduron.",
         "width": "1024",
         "height": "709"
       }
@@ -3453,7 +3453,7 @@
     },
     {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-1856-gare-canal-cours-bonaparte/index.html",
-      "city_id": "avignon",
+"city_id": "avignon",
       "city": "Avignon",
       "department": "Vaucluse",
       "datePublished": "2026-11-20",
