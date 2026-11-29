@@ -3480,7 +3480,7 @@
         "width": "746",
         "height": "515"
       }
-},
+    },
     {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-1978-marche-monclar-commerces-souvenirs/index.html",
       "city_id": "avignon",
@@ -3959,6 +3959,21 @@
         "alt": "Carte postale ancienne de la rue du Vieux-Sextier à Avignon, vue depuis la place Pie, avec boutiques de vêtements, chapeaux exposés, grands stores rayés, passants et publicité murale Oxygénée verte Cusenier.",
         "width": "1306",
         "height": "787"
+      }
+    },
+    {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/synagogue-avignon-juifs-du-pape-commerces-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-11-29",
+      "title": "Avignon : la synagogue de la place de Jérusalem, les anciens commerces du quartier et ces familles juives qui ont marqué l'histoire de la ville",
+      "summary": "Découvrez l'histoire de la synagogue d'Avignon, des Juifs du Pape, de ses anciennes boiseries et des commerces oubliés autour de la place de Jérusalem.",
+      "image": {
+        "src": "/assets/photos/avignon-synagogue-interieur-ancien-chandeliers.png",
+        "alt": "Intérieur ancien de la synagogue d'Avignon avec ses colonnes blanches, ses chandeliers, son Arche Sainte et ses boiseries en noyer.",
+        "width": "1071",
+        "height": "742"
       }
     },
     {
