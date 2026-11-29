@@ -1802,6 +1802,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/restaurant-alcide-lille-1880-bouillon-histoire-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-11-29",
+      "title": "Lille : L'Alcide depuis 1880, cette ancienne brasserie de la Grand-Place où plusieurs générations de Lillois sont venues déjeuner",
+      "summary": "Découvrez l'histoire du restaurant Alcide à Lille depuis 1880, sa verrière ancienne, ses plats traditionnels et les souvenirs de plusieurs générations de Lillois.",
+      "image": {
+        "src": "/assets/photos/lille-ancien-restaurant-alcide-verriere-grand-place.png",
+        "alt": "Ancienne carte postale du restaurant Alcide à Lille, montrant les tables nappées de blanc, les grandes plantes et la salle sous la verrière près de la Grand-Place ; version restaurée par IA.",
+        "width": "1515",
+        "height": "1038"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/restaurant-aux-moules-rue-bethune-ancien-cinema/index.html",
       "city_id": "lille",
       "city": "Lille",
@@ -3465,7 +3480,7 @@
         "width": "746",
         "height": "515"
       }
-    },
+},
     {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-1978-marche-monclar-commerces-souvenirs/index.html",
       "city_id": "avignon",
