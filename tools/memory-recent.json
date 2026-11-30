@@ -1442,6 +1442,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/hopital-charite-lille-maternite-pavillon-olivier-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-11-30",
+      "title": "Lille : l’hôpital de la Charité et la maternité du pavillon Olivier, là où sont nées des générations de Lillois",
+      "summary": "Redécouvrez l'ancien hôpital de la Charité à Lille, la maternité du pavillon Olivier, leur histoire et les souvenirs de générations de Lillois.",
+      "image": {
+        "src": "/assets/photos/lille-hopital-charite-boulevard-montebello-carte-postale-ancienne.webp",
+        "alt": "Ancienne carte postale de l'hôpital de la Charité à Lille, boulevard Montebello, avec une voiture à cheval devant l'entrée.",
+        "width": "1625",
+        "height": "1097"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/hospice-comtesse-lille/index.html",
       "city_id": "lille",
       "city": "Lille",
