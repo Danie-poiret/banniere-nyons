@@ -962,6 +962,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/avenue-peuple-belge-lille-canal-photo-basse-deule/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-11-30",
+      "title": "Lille : avenue du Peuple-Belge, regardez cette photo du canal disparu en 1907… Aurait-on dû conserver cette petite Venise du Nord ?",
+      "summary": "Découvrez l'ancien canal de l'avenue du Peuple-Belge à Lille en photo en 1907, son comblement, les souvenirs lillois et le débat sur sa remise en eau.",
+      "image": {
+        "src": "/assets/photos/lille-avenue-peuple-belge-canal-basse-deule-palais-justice-1907.webp",
+        "alt": "Ancienne photo du canal de la Basse-Deûle à Lille en 1907, aujourd'hui avenue du Peuple-Belge, avec le palais de justice, les quais et les maisons flamandes.",
+        "width": "618",
+        "height": "395"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/bains-lillois-piscine-autrefois/index.html",
       "city_id": "lille",
       "city": "Lille",
