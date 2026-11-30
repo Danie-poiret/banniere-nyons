@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-30T13:47:15.150372+01:00",
+  "checked_at": "2026-11-30T15:29:10.118480+01:00",
   "source": "https://raw.githubusercontent.com/Danie-poiret/agenda-nyons/main/cinema-programme.json",
+  "errors": [],
   "official_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/89a086f4041583943127ce6bf433a570.pdf",
-  "period_end": "2026-12-22",
-  "errors": []
+  "period_end": "2026-12-22"
 }
