@@ -932,6 +932,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/anciennes-portes-lille-remparts-vauban-portes-disparues/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-11-30",
+      "title": "Les anciennes portes de Lille : pourquoi a-t-on détruit les remparts de Vauban et ces magnifiques portes historiques ?",
+      "summary": "Découvrez les anciennes portes de Lille, la porte de Tournai démolie en 1924, les remparts de Vauban et les six portes historiques encore visibles.",
+      "image": {
+        "src": "/assets/photos/lille-ancienne-porte-de-tournai-remparts-vauban.webp",
+        "alt": "Ancienne carte postale de la porte de Tournai à Lille au début du XXe siècle, avec ses deux arches monumentales, les remparts et les rails du tramway.",
+        "width": "1032",
+        "height": "676"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/anciens-abattoirs-rue-saint-sebastien/index.html",
       "city_id": "lille",
       "city": "Lille",
