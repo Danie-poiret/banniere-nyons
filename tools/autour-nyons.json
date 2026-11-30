@@ -1109,6 +1109,21 @@
         "width": 257,
         "height": 337
       }
+    },
+    {
+      "url": "/evenements-nyons/grignan-en-lumieres-2026/",
+      "title": "Grignan en Lumières 2026 : marché de Noël, château illuminé et feu d’artifice le samedi 12 décembre",
+      "description": "Grignan en Lumières le 12 décembre 2026 : marché de Noël, projections gratuites au château, feu d’artifice et carte pour venir depuis Nyons.",
+      "group": "famille",
+      "seasons": [
+        "hiver"
+      ],
+      "image": {
+        "src": "/assets/photos/grignan-en-lumieres-affiche-12-decembre-2026.png",
+        "alt": "Affiche de Grignan en Lumières du 12 décembre 2026 : illuminations, marché de Noël et feu d’artifice.",
+        "width": 250,
+        "height": 410
+      }
     }
   ],
   "featured": [
