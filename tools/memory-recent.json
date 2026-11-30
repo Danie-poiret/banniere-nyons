@@ -917,6 +917,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/ancienne-usine-fives-cail-lille-ouvriers-histoire-demolition/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-11-30",
+      "title": "Lille : l'ancienne usine Fives Cail, ces milliers d'ouvriers qui ont construit les ascenseurs de la tour Eiffel et les tunneliers sous la Manche",
+      "summary": "Retrouvez l'histoire de l'ancienne usine Fives Cail à Lille, ses grandes réalisations, les souvenirs des ouvriers et la transformation du site industriel.",
+      "image": {
+        "src": "/assets/photos/lille-fives-cail-ouvriers-construction-metallique-ancienne.webp",
+        "alt": "Photographie ancienne d’ouvriers au milieu d’une grande structure métallique rivetée, illustrant l’histoire de Fives Cail.",
+        "width": "1717",
+        "height": "2405"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/anciennes-halles-solferino-marche-nuit-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
