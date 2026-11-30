@@ -152,6 +152,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/caserne-part-dieu-lyon-avant-centre-commercial/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-11-30",
+      "title": "Lyon : la caserne de la Part-Dieu avant 1968, quand les chevaux, les militaires et les familles occupaient le quartier du futur centre commercial",
+      "summary": "Découvrez la caserne de la Part-Dieu à Lyon avant sa démolition en 1968 : cuirassiers, service militaire, rapatriés d'Algérie et souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/lyon-caserne-part-dieu-cuirassiers-avant-1968.webp",
+        "alt": "Photographie aérienne de l'ancienne caserne des Cuirassiers de la Part-Dieu à Lyon, avec ses bâtiments militaires et ses cours arborées avant la démolition de 1968.",
+        "width": "1325",
+        "height": "960"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/cirque-rancy-cours-de-verdun-autrefois/index.html",
       "city_id": "lyon",
       "city": "Lyon",
