@@ -332,6 +332,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/lyon-annees-1970-grand-bazar-pont-lafayette/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-11-30",
+      "title": "Lyon années 1970 : l'ancien Grand Bazar et le pont Lafayette",
+      "summary": "Redécouvrez Lyon avant les grandes transformations des années 1970 : le Grand Bazar, les Galeries Lafayette, le pont Lafayette et Fourvière.",
+      "image": {
+        "src": "/assets/photos/lyon-annees-1960-1970-grand-bazar-pont-lafayette-fourviere.webp",
+        "alt": "Ancienne vue aérienne de Lyon avec le pont Lafayette, les Galeries Lafayette des Cordeliers, la Presqu'île et la basilique de Fourvière.",
+        "width": "2048",
+        "height": "1473"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/opera-lyon-grand-theatre/index.html",
       "city_id": "lyon",
       "city": "Lyon",
