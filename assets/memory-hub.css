@@ -1,0 +1,82 @@
+/* Mémoire de France: the portal, without changing the story layouts. */
+.memory-hub{--memory-ink:#273d31;--memory-muted:#62675e;--memory-paper:#fffdf7;--memory-line:#dedecf;--memory-accent:#9b563b;background:#f4f1e7;color:var(--memory-ink)}
+.memory-hub .hero{padding:26px 20px 48px;background:linear-gradient(115deg,#243c30,#3c5140);color:#fffdf3;text-align:left}
+.memory-hub .hero>.inner{max-width:1120px;margin:auto}
+.memory-hub .region-breadcrumb{font-size:.79rem;margin:0 0 32px;color:#d9dfd2}
+.memory-hub .region-breadcrumb ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.memory-hub .region-breadcrumb li+li::before{content:'→';margin-right:8px;opacity:.65}
+.memory-hub .region-breadcrumb a{color:inherit}
+.memory-hub .memory-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:68px}
+.memory-hub .memory-eyebrow{display:block;text-transform:uppercase;font-size:.7rem;font-weight:750;letter-spacing:.14em;color:var(--memory-accent)}
+.memory-hub .hero .memory-eyebrow{color:#e3c89d}
+.memory-hub .hero h1{font:500 clamp(2.8rem,5.2vw,4.5rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:16px 0}
+.memory-hub .memory-subtitle{font:400 1.35rem/1.35 Georgia,serif;color:#e5d6b6;margin:0 0 22px}
+.memory-hub .memory-hero-title>p:not(.memory-subtitle):not(.memory-signature){font-size:.95rem;line-height:1.75;margin:0 0 13px;color:#f0f0e3}
+.memory-hub .memory-signature{font:italic .9rem/1.5 Georgia,serif}
+.memory-hub .hero .memory-signature{margin:18px 0;color:#ead7b7}
+.memory-hub .memory-quick-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:23px}
+.memory-hub .memory-quick-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 13px;border:1px solid #99ad95;border-radius:7px;color:#fff8e7;font-size:.8rem;font-weight:700;text-decoration:none;line-height:1.35}
+.memory-hub .memory-quick-links a:first-child{color:#273d31;background:#f4e9cc;border-color:#f4e9cc}
+.memory-hub .memory-quick-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.memory-hub .memory-hero-photo{margin:12px 0;padding:12px 12px 0;background:#fffcf3;box-shadow:0 18px 40px #10211740;border-radius:3px;transform:rotate(1deg);color:var(--memory-ink)}
+.memory-hub .memory-hero-photo a{display:block;background:#e9e3d6}
+.memory-hub .memory-hero-photo img{display:block;width:100%;height:auto}
+.memory-hub .memory-hero-photo figcaption{padding:15px 6px 19px;font:600 1.1rem/1.5 Georgia,serif}
+.memory-hub .memory-hero-photo figcaption>span:first-child{display:block;font:600 .66rem/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#8e664d;margin-bottom:4px}
+.memory-hub main{padding:0}
+.memory-hub main>.wrap{max-width:1120px;padding:36px 0 30px}
+.memory-hub .region-section{margin:0 0 60px}
+.memory-hub .memory-section-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:24px}
+.memory-hub .memory-section-heading h2{font:500 clamp(1.9rem,3vw,2.5rem)/1.15 Georgia,serif;letter-spacing:-.025em;color:var(--memory-ink);margin:7px 0 0}
+.memory-hub .memory-section-heading>p{font-size:.9rem;line-height:1.6;max-width:315px;color:var(--memory-muted);margin:0}
+.memory-hub .memory-grid{display:grid;gap:22px}
+.memory-hub .memory-recent-grid,.memory-hub .memory-stories-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.memory-hub .memory-regions-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.memory-hub .memory-card{padding:0;overflow:hidden;min-width:0;display:flex;border:1px solid var(--memory-line);border-radius:12px;background:var(--memory-paper);box-shadow:0 4px 12px #30432c06;transition:border-color .15s,box-shadow .15s}
+.memory-hub .memory-card>a{display:flex;flex-direction:column;flex:1;color:inherit;text-decoration:none;min-width:0}
+.memory-hub .memory-image{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:#e8e3d6;overflow:hidden;border-bottom:1px solid var(--memory-line)}
+.memory-hub .memory-image img{display:block;width:100%;height:100%;object-fit:contain}
+.memory-hub .memory-card-body{padding:21px;display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0}
+.memory-hub .memory-location{text-transform:uppercase;font-size:.64rem;font-weight:750;letter-spacing:.075em;color:var(--memory-accent);margin-bottom:10px}
+.memory-hub .memory-card h3{font:600 1.24rem/1.3 Georgia,serif;letter-spacing:-.015em;margin:0 0 12px;color:var(--memory-ink);overflow-wrap:break-word}
+.memory-hub .memory-recent-grid h3,.memory-hub .memory-stories-grid h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.memory-hub .memory-card p{font-size:.88rem;line-height:1.65;color:var(--memory-muted);margin:0 0 20px}
+.memory-hub .memory-recent-grid .memory-card p,.memory-hub .memory-stories-grid .memory-card p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.memory-hub .memory-read{margin-top:auto;font-size:.82rem;font-weight:750;text-decoration:underline;text-underline-offset:4px;color:#3b5134}
+.memory-hub .memory-credit{font-size:.69rem;line-height:1.5;color:var(--memory-muted);margin-top:12px}
+.memory-hub .memory-card:hover{border-color:#9aa78e;box-shadow:0 8px 20px #30432c12}
+.memory-hub .memory-card a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.memory-hub .memory-regions-grid .memory-card-body{padding:18px}
+.memory-hub .memory-regions-grid h3{font-size:1.2rem}
+.memory-hub .memory-regions-grid .memory-image{aspect-ratio:16/9}
+.memory-hub .memory-directory{padding:32px;border:1px solid var(--memory-line);border-radius:14px;background:#ebeadd}
+.memory-hub [hidden]{display:none!important}
+.memory-hub .memory-directory-controls{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;align-items:end;gap:16px;padding:0;margin:0}
+.memory-hub .memory-directory-controls label{display:block;font-size:.78rem;font-weight:750;margin:0 0 7px;color:var(--memory-ink)}
+.memory-hub .memory-directory-controls input,.memory-hub .memory-directory-controls select{box-sizing:border-box;display:block;width:100%;min-width:0;height:48px;padding:10px 12px;border:1px solid #aab29b;border-radius:7px;background:#fffdf7;color:var(--memory-ink);font:400 1rem system-ui,sans-serif}
+.memory-hub #memory-city-reset{box-sizing:border-box;height:48px;padding:10px 15px;border:1px solid #9aa68f;border-radius:7px;background:transparent;color:var(--memory-ink);font:600 .85rem system-ui,sans-serif;cursor:pointer}
+.memory-hub #memory-city-reset:hover{background:#fffdf7}
+.memory-hub .memory-results{font-size:.82rem;color:#555f51;margin:15px 0}
+.memory-hub .memory-directory .memory-cities-nav{padding:0;margin:0;border:0;border-radius:0;background:transparent}
+.memory-hub .memory-directory .memory-cities-nav h2{display:none}
+.memory-hub .memory-directory .memory-cities-nav ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;padding:0;margin:0;list-style:none}
+.memory-hub .memory-directory .memory-cities-nav li{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0;padding:16px;border:1px solid #d2d6c5;border-radius:8px;background:var(--memory-paper);min-width:0}
+.memory-hub .memory-directory .memory-cities-nav a{font:600 1.05rem/1.35 Georgia,serif;color:var(--memory-ink);text-decoration:none;overflow-wrap:anywhere}
+.memory-hub .memory-directory .memory-cities-nav a::after{content:'';position:absolute;inset:0;border-radius:8px}
+.memory-hub .memory-directory .memory-cities-nav li>span{font-size:.75rem;color:#64705c;pointer-events:none}
+.memory-hub .memory-directory .memory-cities-nav li>span::after{content:' récits'}
+.memory-hub .memory-directory .memory-cities-nav li.memory-single-story>span::after{content:' récit'}
+.memory-hub .memory-directory .memory-cities-nav li:hover{border-color:#8e9e7f;background:#f6f5e9}
+.memory-hub .memory-directory .memory-cities-nav li:focus-within{outline:3px solid #a15d3b;outline-offset:3px}
+.memory-hub .memory-directory .memory-cities-nav a:focus-visible{outline:none}
+.memory-hub .memory-empty{padding:28px 0 8px;font-size:.9rem;line-height:1.6}
+.memory-hub .memory-empty p{margin:8px 0 0}
+.memory-hub .memory-conclusion{max-width:800px;margin:0 auto;padding:24px 20px 12px;text-align:center;border:0;background:none}
+.memory-hub .memory-conclusion p{font:400 1.14rem/1.8 Georgia,serif;color:#43523b;margin:0 0 14px}
+.memory-hub .memory-bottom-links{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;margin-top:30px;border-top:1px solid var(--memory-line);padding-top:22px;font-size:.87rem}
+.memory-hub :is(main,.hero) a:focus-visible,.memory-hub :is(input,select,button):focus-visible{outline:3px solid #bd774d;outline-offset:4px;border-radius:4px}
+.memory-hub :is(#recentes,#villes,#regions,#histoires){scroll-margin-top:115px}
+@media(max-width:1000px){.memory-hub .memory-hero-grid{gap:34px}.memory-hub .memory-regions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.memory-hub .memory-directory .memory-cities-nav ul{grid-template-columns:repeat(3,minmax(0,1fr))}.memory-hub .memory-recent-grid,.memory-hub .memory-stories-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.memory-hub .hero{padding:22px 20px 30px}.memory-hub .memory-hero-grid{grid-template-columns:1fr;gap:24px}.memory-hub .memory-hero-photo{max-width:510px;width:calc(100% - 24px);margin:4px auto 8px;transform:none}.memory-hub .hero h1{max-width:550px}.memory-hub .memory-section-heading{display:block}.memory-hub .memory-section-heading>p{margin-top:12px;max-width:100%}.memory-hub .memory-directory{padding:24px}.memory-hub .memory-directory-controls{grid-template-columns:1fr 1fr}.memory-hub #memory-city-reset{justify-self:start;grid-column:1/-1;height:42px}.memory-hub .memory-directory .memory-cities-nav ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.memory-hub main>.wrap{width:calc(100% - 32px);padding-top:28px}.memory-hub .region-section{margin-bottom:40px}.memory-hub .hero h1{font-size:3rem}.memory-hub .memory-subtitle{font-size:1.2rem}.memory-hub .memory-hero-title>p:not(.memory-subtitle):not(.memory-signature){font-size:.91rem}.memory-hub .memory-quick-links{gap:8px}.memory-hub .memory-quick-links a{font-size:.78rem}.memory-hub .memory-hero-photo figcaption{font-size:1rem}.memory-hub .memory-recent-grid,.memory-hub .memory-stories-grid{grid-template-columns:1fr}.memory-hub .memory-regions-grid{gap:12px}.memory-hub .memory-regions-grid .memory-card-body{padding:13px}.memory-hub .memory-regions-grid h3{font-size:1.04rem}.memory-hub .memory-regions-grid p{font-size:.8rem}.memory-hub .memory-regions-grid .memory-read{font-size:.74rem}.memory-hub .memory-directory{padding:20px 16px}.memory-hub .memory-directory-controls{grid-template-columns:1fr;gap:13px}.memory-hub .memory-directory .memory-cities-nav ul{gap:9px}.memory-hub .memory-directory .memory-cities-nav li{padding:13px 11px}.memory-hub .memory-directory .memory-cities-nav a{font-size:1rem}.memory-hub .memory-section-heading h2{font-size:1.85rem}.memory-hub .memory-bottom-links{display:grid}.memory-hub .memory-conclusion{padding:0 5px}.memory-hub :is(#recentes,#villes,#regions,#histoires){scroll-margin-top:95px}}
+@media(prefers-reduced-motion:reduce){.memory-hub .memory-card{transition:none}}
