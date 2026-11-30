@@ -137,6 +137,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/cafe-neuf-maison-vettard-place-bellecour-histoire/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-11-30",
+      "title": "Le Café Neuf (Maison Vettard) place Bellecour : l’histoire de l’institution gastronomique disparue de Lyon",
+      "summary": "Redécouvrez le Café Neuf et la Maison Vettard à Lyon : restaurant étoilé de la place Bellecour, histoire de Marius et Jean Vettard et souvenirs des Lyonnais.",
+      "image": {
+        "src": "/assets/photos/lyon-cafe-neuf-maison-vettard-place-bellecour.webp",
+        "alt": "Ancienne devanture du Café Neuf et du restaurant gastronomique Maison Vettard au 7 place Bellecour à Lyon.",
+        "width": "870",
+        "height": "595"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/carrefour-brotteaux-brasserie-du-parc-astoria/index.html",
       "city_id": "lyon",
       "city": "Lyon",
