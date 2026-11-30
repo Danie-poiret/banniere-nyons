@@ -377,6 +377,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/perrache-lyon-avant-apres-cours-verdun-disparu/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-11-30",
+      "title": "Perrache à Lyon avant / après : le Cours de Verdun disparu",
+      "summary": "Redécouvrez le cours de Verdun à Lyon avant la construction du centre d'échanges de Perrache : photos anciennes, vogues, cirques et souvenirs des Lyonnais.",
+      "image": {
+        "src": "/assets/photos/lyon-cours-midi-verdun-coteau-sainte-foy-carte-postale.webp",
+        "alt": "Ancienne carte postale du cours du Midi, devenu cours de Verdun, à Lyon, avec les arbres, les tramways, l'hôtel Terminus et le coteau de Sainte-Foy.",
+        "width": "397",
+        "height": "251"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/place-antonin-poncet-parking-annees-1970-charite/index.html",
       "city_id": "lyon",
       "city": "Lyon",
