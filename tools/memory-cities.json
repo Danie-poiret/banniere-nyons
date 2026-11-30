@@ -617,6 +617,18 @@
       "existing": false,
       "legacy": [],
       "unified_card_grid": true
+    },
+    {
+      "id": "aix-en-provence",
+      "name": "Aix-en-Provence",
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence",
+      "department": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "intro": "Une devanture, un nom de commerçant, un service de table conservé depuis son mariage… Retrouvez Aix-en-Provence autrefois à travers les photographies anciennes et les souvenirs des habitants. Ce premier récit ouvre les portes d’À la Ménagère et de l’histoire des frères Girard.",
+      "title": "Aix-en-Provence autrefois : commerces et souvenirs",
+      "description": "Photographies anciennes et souvenirs d’Aix-en-Provence : À la Ménagère, les frères Girard, les listes de mariage et les anciens commerces aixois.",
+      "existing": false,
+      "legacy": []
     }
   ],
   "legacy_allowed_paths": [

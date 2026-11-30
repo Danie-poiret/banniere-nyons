@@ -1450,10 +1450,10 @@
       "title": "Lille : l’hôpital de la Charité et la maternité du pavillon Olivier, là où sont nées des générations de Lillois",
       "summary": "Redécouvrez l'ancien hôpital de la Charité à Lille, la maternité du pavillon Olivier, leur histoire et les souvenirs de générations de Lillois.",
       "image": {
-        "src": "/assets/photos/lille-hopital-charite-boulevard-montebello-carte-postale-ancienne.webp",
+        "src": "/assets/photos/lille-hopital-charite-boulevard-montebello-carte-postale-ancienne.webp?v=20261130-2",
         "alt": "Ancienne carte postale de l'hôpital de la Charité à Lille, boulevard Montebello, avec une voiture à cheval devant l'entrée.",
-        "width": "1625",
-        "height": "1097"
+        "width": "855",
+        "height": "547"
       }
     },
     {
@@ -2771,7 +2771,7 @@
       "summary": "Freddy Tondeur, reporter, explorateur et Grand Maître des Chevaliers de l'Olivier : son histoire à Nyons, ses voyages et les souvenirs de ceux qui l'ont connu.",
       "image": {
         "src": "/assets/photos/freddy-tondeur-georges-blanc-nyons-2007.webp",
-        "alt": "Deux hommesportant des médailles sur une photographie légendée Freddy Tondeur et Georges Blanc, prise à Nyons le 22 décembre 2007.",
+        "alt": "Deux hommes portant des médailles sur une photographie légendée Freddy Tondeur et Georges Blanc, prise à Nyons le 22 décembre 2007.",
         "width": "1649",
         "height": "1759"
       }
@@ -2917,7 +2917,7 @@
       "city": "Paris",
       "department": "Paris — département 75",
       "datePublished": "2026-10-21",
-      "title": "Paris: Beaubourg et les souvenirs des années 1970",
+      "title": "Paris : Beaubourg et les souvenirs des années 1970",
       "summary": "Paris, Beaubourg dans les années 1970 : retrouvez le chantier du Centre Pompidou, les vieux immeubles, les commerces et les souvenirs des habitants du quartier.",
       "image": {
         "src": "/assets/photos/beaubourg-paris-chantier-annees-1970.webp",
@@ -3029,6 +3029,21 @@
         "alt": "Vue représentant le magasin Tati à Barbès à Paris, ses enseignes bleues, ses auvents à carreaux roses et blancs, ses vitrines et la foule devant les boutiques.",
         "width": "660",
         "height": "781"
+      }
+    },
+    {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/a-la-menagere-aix-en-provence-girard-freres-listes-mariage/index.html",
+      "city_id": "aix-en-provence",
+      "city": "Aix-en-Provence",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-11-30",
+      "title": "Aix-en-Provence : À la Ménagère, les frères Girard et ce grand magasin où des générations d’Aixois ont déposé leur liste de mariage",
+      "summary": "Retrouvez À la Ménagère à Aix-en-Provence, l'histoire des frères Girard, les listes de mariage et les souvenirs des anciens clients et employés.",
+      "image": {
+        "src": "/assets/photos/aix-en-provence-a-la-menagere-girard-freres-photo-ancienne.webp",
+        "alt": "Ancienne photographie du grand magasin À la Ménagère Girard Frères, bazar et quincaillerie place des Chapeliers à Aix-en-Provence.",
+        "width": "810",
+        "height": "827"
       }
     },
     {
