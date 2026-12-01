@@ -212,3 +212,8 @@ Réutiliser le style partagé `/assets/standard-article-layout.css?v=20261107-ph
 - Avant de confirmer : vérifier uniquement les pages modifiées, une fois sur ordinateur et mobile, puis leur version publiée. Ne pas lancer un audit général ou refaire les recherches pour appliquer ce modèle.
 
 Ce modèle est déjà appliqué à La Grihète, aux Croquettes de Vinsobres, aux Opticiens, au guide des chambres d’hôtes, à Dodo Etc. et à L’Électron Libre. Les récits de Mémoire de France conservent leur modèle spécifique déjà enregistré.
+
+
+## Mentions éditoriales des témoignages — 1er décembre 2026
+
+À la demande explicite du propriétaire, ne pas afficher ni réintroduire dans les articles les mentions indiquant que les prénoms ont été modifiés, que les témoignages ont été anonymisés ou légèrement reformulés. Lors du retrait de ces mentions, conserver les témoignages, les sources, les réserves factuelles et les précisions pratiques utiles ; ne modifier ni les dates de publication ni les adresses.
