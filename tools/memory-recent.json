@@ -3362,6 +3362,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/lycee-longchamp-marseille-1938-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-01",
+      "title": "Marseille : le lycée Longchamp en 1938, l'annexe Grobet et les souvenirs des anciennes élèves",
+      "summary": "Redécouvrez l’histoire du lycée Longchamp à Marseille (devenu collège Jean-de-Bernardy) : la photo de classe de 1938, l'annexe Grobet et les témoignages.",
+      "image": {
+        "src": "/assets/photos/lycee-longchamp-marseille-photo-classe-1938.webp",
+        "alt": "Photographie de classe de 18 jeunes filles du lycée Longchamp à Marseille en mars 1938.",
+        "width": "817",
+        "height": "615"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/marche-prado-marseille-1931/index.html",
       "city_id": "marseille",
       "city": "Marseille",
