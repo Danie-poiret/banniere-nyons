@@ -1877,6 +1877,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/premier-magasin-boulanger-freres-1954-wazemmes-photo/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-01",
+      "title": "L’histoire du tout premier magasin « Boulanger Frères » à Lille (Wazemmes) avant le géant de l'électroménager",
+      "summary": "Découvrez les débuts de Boulanger Frères à Lille en 1954, les magasins de Wazemmes, de la rue Gambetta et d'Emmerin, et les souvenirs des anciens clients.",
+      "image": {
+        "src": "/assets/photos/premier-magasin-boulanger-freres-philips-lille-wazemmes.webp",
+        "alt": "Ancienne devanture du magasin Boulanger Frères Philips à Lille, avec ses téléviseurs, sa vitrine 100 idées cadeaux et ses appareils électroménagers exposés sur le trottoir.",
+        "width": "963",
+        "height": "756"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/prisunic-rue-gambetta-lille/index.html",
       "city_id": "lille",
       "city": "Lille",
