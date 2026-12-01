@@ -3992,6 +3992,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/hotel-boutier-avignon-place-horloge/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-01",
+      "title": "Hôtel Boutier à Avignon : l'histoire du 26 place de l'Horloge, de l'ancien restaurant à La Grille",
+      "summary": "Retrouvez l'histoire de l'hôtel Boutier à Avignon, son successeur Vigne, le restaurant La Grille et les anciens commerces du 26 place de l'Horloge.",
+      "image": {
+        "src": "/assets/photos/hotel-restaurant-boutier-26-place-horloge-avignon.webp",
+        "alt": "Ancienne façade de l'hôtel-restaurant Boutier au 26 place de l'Horloge à Avignon, avec l'enseigne Vigne successeur.",
+        "width": "1024",
+        "height": "643"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/inondations-1910-corps-saints-7eme-genie-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
