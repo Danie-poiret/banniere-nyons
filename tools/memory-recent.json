@@ -887,6 +887,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Dunkerque/porte-de-rosendael-anciens-remparts-tramway-photo/index.html",
+      "city_id": "dunkerque",
+      "city": "Dunkerque",
+      "department": "Nord",
+      "datePublished": "2026-12-01",
+      "title": "La Porte de Rosendaël et les anciens remparts de Dunkerque : de « l’ancien pont » au passage du tramway",
+      "summary": "Découvrez la porte de Rosendaël à Dunkerque, son ancien pont, le tramway, la démolition des remparts et l'histoire de la Basse-Ville et des Glacis.",
+      "image": {
+        "src": "/assets/photos/dunkerque-porte-de-rosendael-ancien-pont-remparts-tramway.webp",
+        "alt": "Carte postale ancienne de la porte de Rosendaël à Dunkerque avec le tramway électrique numéro 8 traversant le pont des fortifications.",
+        "width": "2048",
+        "height": "1246"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Dunkerque/remorqueurs-europe-brave-ferry-saint-germain/index.html",
       "city_id": "dunkerque",
       "city": "Dunkerque",
