@@ -1802,6 +1802,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/place-general-de-gaulle-lille-annees-60-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-01",
+      "title": "Lille autrefois : la place du Général-de-Gaulle dans les années 60, ses tramways, ses kiosques et son marché aux fleurs",
+      "summary": "Retrouvez la Grand-Place de Lille dans les années 60 : tramway B, marché aux fleurs, kiosques, Déesse, Voix du Nord et souvenirs des anciens Lillois.",
+      "image": {
+        "src": "/assets/photos/lille-place-general-de-gaulle-annees-1960-tramway-b.webp",
+        "alt": "Photographie ancienne de la Grand-Place de Lille dans les années 1960 avec le tramway B, la Déesse, le marché aux fleurs et La Voix du Nord.",
+        "width": "1887",
+        "height": "1410"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/place-louise-bettignies-bon-bouillon-cinema-capri-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
