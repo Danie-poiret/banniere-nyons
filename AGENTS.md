@@ -217,3 +217,8 @@ Ce modèle est déjà appliqué à La Grihète, aux Croquettes de Vinsobres, aux
 ## Mentions éditoriales des témoignages — 1er décembre 2026
 
 À la demande explicite du propriétaire, ne pas afficher ni réintroduire dans les articles les mentions indiquant que les prénoms ont été modifiés, que les témoignages ont été anonymisés ou légèrement reformulés. Lors du retrait de ces mentions, conserver les témoignages, les sources, les réserves factuelles et les précisions pratiques utiles ; ne modifier ni les dates de publication ni les adresses.
+
+
+## Liens de la rubrique « À découvrir aussi » — 1er décembre 2026
+
+Conserver chaque titre de la liste « À découvrir aussi » comme un vrai lien cliquable. Ne pas supprimer le lien dans cette liste lorsque sa destination apparaît déjà plus haut dans le récit ; cette consigne prévaut sur la déduplication générale pour ce bloc de navigation.
