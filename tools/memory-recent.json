@@ -947,6 +947,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/ancien-grand-theatre-lequeux-incendie-1903-photo/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-01",
+      "title": "L’ancien Grand Théâtre de Lille (théâtre Lequeux) avant le terrible incendie d'avril 1903",
+      "summary": "Découvrez l'ancien Grand Théâtre Lequeux de Lille avant l'incendie de 1903, ses commerces voisins et les recherches sur les photographies de sa salle disparue.",
+      "image": {
+        "src": "/assets/photos/ancien-grand-theatre-lequeux-lille-place-du-theatre-avant-1903.webp",
+        "alt": "Photographie ancienne du Grand Théâtre Lequeux à Lille, à côté de la Vieille Bourse et du magasin À la Belle Jardinière, avant l'incendie de 1903.",
+        "width": "2048",
+        "height": "1500"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/ancien-stade-henri-jooris/index.html",
       "city_id": "lille",
       "city": "Lille",
