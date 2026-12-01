@@ -3752,6 +3752,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-caserne-passagers-beaux-arts-rue-des-lices/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-01",
+      "title": "Avignon : l'ancienne Caserne des Passagers, Madame Coupier et l'École des Beaux-Arts de la rue des Lices",
+      "summary": "Retrouvez l'histoire de la Caserne des Passagers à Avignon, des anciens Beaux-Arts, de Madame Coupier et des familles de la rue des Lices.",
+      "image": {
+        "src": "/assets/photos/avignon-caserne-passagers-rue-des-lices-carte-postale-1188.webp",
+        "alt": "Ancienne Caserne des Passagers à Avignon rue des Lices, avec ses galeries à arcades, ses grilles et des enfants sur le trottoir.",
+        "width": "1024",
+        "height": "642"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-champfleury-accordeoniste-1966/index.html",
       "city_id": "avignon",
       "city": "Avignon",
