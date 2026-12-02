@@ -4082,6 +4082,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/cinema-le-club-lido-avignon-saint-ruf-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-02",
+      "title": "Le cinéma Le Club à Avignon, devenu Le Lido : des bombardements de 1944 aux fauteuils rouges, aux arbres de Noël et aux souvenirs de Saint-Ruf",
+      "summary": "Retrouvez le cinéma Le Club à Avignon, devenu Le Lido : bombardements de 1944, Léon Roustan, Francis Mondex et souvenirs des habitants de Saint-Ruf.",
+      "image": {
+        "src": "/assets/photos/avignon-ancien-cinema-le-club-saint-ruf-bombardements-1944.webp",
+        "alt": "Photographie historique d'un bâtiment endommagé à Avignon, présenté comme l'ancien cinéma Le Club du quartier Saint-Ruf après les bombardements de 1944.",
+        "width": "1063",
+        "height": "757"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/cinema-le-palace-avignon-histoire-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
