@@ -32,6 +32,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Drome/Nyons/nyons-refugies-juifs-sarrois-1935-1944/index.html",
+      "city_id": "nyons",
+      "city": "Nyons",
+      "department": "Drôme",
+      "datePublished": "2026-12-02",
+      "title": "De la Sarre à Nyons dès 1935 : l'histoire des familles juives réfugiées, des enfants du collège Roumanille et des déportations de 1944",
+      "summary": "Découvrez l'histoire des familles juives sarroises réfugiées à Nyons dès 1935, leurs enfants au collège Roumanille, leur synagogue et les rafles de 1942-1944.",
+      "image": {
+        "src": "/assets/photos/ancienne-synagogue-nyons-familles-juives-sarroises.webp",
+        "alt": "Visuel intitulé « La synagogue de Nyons », consacré à l'histoire des familles juives sarroises réfugiées à Nyons.",
+        "width": "526",
+        "height": "526"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Drome/Valence-annees-1960-rhone-autoroute-a7/index.html",
       "city_id": "valence",
       "city": "Valence",
