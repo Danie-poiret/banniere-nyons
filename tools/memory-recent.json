@@ -947,6 +947,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/43e-regiment-infanterie-lille-citadelle-histoire-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-02",
+      "title": "43e régiment d'infanterie de Lille : « 43e, ton passé, t'en souviens-tu ? » De Royal-des-Vaisseaux aux souvenirs des anciens de la Citadelle",
+      "summary": "Retrouvez le 43e régiment d'infanterie de Lille : Royal-des-Vaisseaux, Citadelle de Vauban, musique militaire, dissolution et souvenirs des anciens appelés.",
+      "image": {
+        "src": "/assets/photos/citadelle-lille-casernement-43e-regiment-infanterie-autrefois.webp",
+        "alt": "Ancienne carte postale du casernement du 43e régiment d'infanterie dans la Citadelle de Vauban à Lille.",
+        "width": "923",
+        "height": "640"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/aeroport-lille-lesquin-annees-1970-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
