@@ -1232,6 +1232,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/caserne-pompiers-bouvines-lille-fives-jardin-lardemer/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-02",
+      "title": "Lille-Fives : la caserne des pompiers Bouvines, le jardin Lardemer, l'école Descartes et les souvenirs du dancing Le Fiviana",
+      "summary": "Redécouvrez Lille-Fives autrefois : l'ancienne caserne des pompiers Bouvines, le jardin Lardemer, l'école Descartes, le Fiviana et la friterie Mado.",
+      "image": {
+        "src": "/assets/photos/lille-fives-caserne-pompiers-bouvines-jardin-lardemer.webp",
+        "alt": "Carte postale ancienne de la caserne des pompiers Lille-Bouvines, ancienne maison Barrois, à l'angle des rues de Bouvines et de la Phalecque.",
+        "width": "646",
+        "height": "400"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/caserne-quartier-kleber-lille-souvenirs-service-militaire/index.html",
       "city_id": "lille",
       "city": "Lille",
