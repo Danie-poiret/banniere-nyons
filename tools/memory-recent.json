@@ -3842,6 +3842,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/anciens-autocars-avignon-boulevard-saint-roch-remparts-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-02",
+      "title": "Avignon au temps des grands autocars : le boulevard Saint-Roch, les compagnies historiques (Arnaud, Roux, STAM, Rapides du Sud-Est) et les souvenirs des voyageurs",
+      "summary": "Redécouvrez les anciens autocars d’Avignon le long des remparts : cars Arnaud, Roux, STAM, Rapides du Sud-Est, Cyprienne et les souvenirs des voyageurs.",
+      "image": {
+        "src": "/assets/photos/avignon-anciens-autocars-boulevard-saint-roch-remparts-emile-marfoure.jpg",
+        "alt": "Photographie ancienne attribuée à Émile Marfoure montrant les grands autocars bleus et blancs stationnés le long des remparts du boulevard Saint-Roch à Avignon.",
+        "width": "623",
+        "height": "453"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/auberge-pont-saint-benezet-famille-casse-avignon/index.html",
       "city_id": "avignon",
       "city": "Avignon",
