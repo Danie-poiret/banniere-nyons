@@ -4022,6 +4022,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/cinema-le-palace-avignon-histoire-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-02",
+      "title": "Le cinéma Le Palace à Avignon autrefois : ses 2 300 places, la famille Pezet, les grandes vedettes et les souvenirs des Avignonnais",
+      "summary": "Retrouvez l'histoire du cinéma Le Palace à Avignon depuis 1910 : ses 2 300 places, la famille Pezet, Fernandel, Brel, Johnny et les souvenirs des Avignonnais.",
+      "image": {
+        "src": "/assets/photos/ancien-palace-theatre-avignon-1910-cours-jean-jaures.webp",
+        "alt": "Ancienne carte postale du Palace-Théâtre d'Avignon construit en 1910, avec sa façade d'origine, ses balcons et les platanes du cours Jean-Jaurès.",
+        "width": "729",
+        "height": "469"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/cinema-palladium-rio-avignon-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
