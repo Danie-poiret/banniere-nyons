@@ -1232,6 +1232,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/caserne-quartier-kleber-lille-souvenirs-service-militaire/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-02",
+      "title": "Lille : la caserne Kléber, les souvenirs du service militaire et cette Cité des Tabacs que les anciens du quartier n'ont jamais oubliée",
+      "summary": "Redécouvrez la caserne Kléber à Lille : les chasseurs à cheval, les souvenirs du service militaire, l'ancienne manufacture et la Cité des Tabacs.",
+      "image": {
+        "src": "/assets/photos/caserne-kleber-lille-entree-1930.webp",
+        "alt": "Entrée de la caserne Kléber à Lille vers 1930, avec sa guérite, ses grilles et les militaires dans la cour.",
+        "width": "1489",
+        "height": "888"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/caserne-vandamme-lille-souvenirs-militaires/index.html",
       "city_id": "lille",
       "city": "Lille",
