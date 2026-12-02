@@ -1232,6 +1232,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/caserne-malus-sapeurs-pompiers-lille-rue-de-bruxelles/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-02",
+      "title": "Lille : la caserne Malus, quand les sapeurs-pompiers partaient encore combattre les incendies avec des chevaux",
+      "summary": "Redécouvrez la caserne Malus à Lille depuis 1892 : ses anciens pompiers, les attelages de chevaux, la rue de Bruxelles et les souvenirs des soldats du feu.",
+      "image": {
+        "src": "/assets/photos/lille-caserne-malus-pompiers-cour-1904.webp",
+        "alt": "Ancienne carte postale des sapeurs-pompiers rassemblés dans la cour pavée attribuée à la caserne Malus à Lille.",
+        "width": "1600",
+        "height": "1058"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/caserne-pompiers-bouvines-lille-fives-jardin-lardemer/index.html",
       "city_id": "lille",
       "city": "Lille",
