@@ -1757,6 +1757,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/lille-1909-eglise-sucre-patissier-watteny-saint-maurice/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-03",
+      "title": "Lille en 1909 : l'incroyable église en sucre du pâtissier Watteny et l'histoire de Saint-Maurice",
+      "summary": "Découvrez l'incroyable église en sucre du pâtissier Watteny, primée en 1909 à Paris, et l'histoire de Saint-Maurice à Lille à travers les souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/lille-1909-eglise-en-sucre-patissier-watteny.webp",
+        "alt": "Église gothique entièrement réalisée en sucre par le pâtissier Watteny, installé rue du Faubourg-de-Roubaix à Lille et récompensé à Paris en 1909.",
+        "width": "526",
+        "height": "837"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/lille-annees-1970-grand-place-avant-pietonnisation-photos/index.html",
       "city_id": "lille",
       "city": "Lille",
