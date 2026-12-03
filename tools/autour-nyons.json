@@ -1124,6 +1124,19 @@
         "width": 250,
         "height": 410
       }
+    },
+    {
+      "url": "/a-faire-autour-de-Nyons/crestet-vaucluse/",
+      "title": "Le Crestet dans le Vaucluse : que voir et que faire dans ce village perché près de Nyons ?",
+      "description": "Découvrez Le Crestet près de Nyons et Vaison-la-Romaine : château médiéval, ruelles, Mont Ventoux, randonnées, restaurants et villages à visiter.",
+      "group": "villages",
+      "seasons": [],
+      "image": {
+        "src": "/assets/photos/crestet-vaucluse-village-perche.webp",
+        "alt": "Village perché du Crestet dans le Vaucluse, avec son château dominant les maisons en pierre.",
+        "width": 535,
+        "height": 421
+      }
     }
   ],
   "featured": [
