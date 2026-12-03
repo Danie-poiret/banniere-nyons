@@ -317,6 +317,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/grand-bazar-lyon-histoire-photos-demolition-2005/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-03",
+      "title": "Lyon : le Grand Bazar des Cordeliers, de 1886 à sa démolition en 2005, l'histoire d'un magasin que les Lyonnais n'ont jamais oublié",
+      "summary": "Découvrez l'histoire du Grand Bazar de Lyon, ses photos anciennes, sa célèbre pendule, les souvenirs des employés et sa démolition aux Cordeliers en 2005.",
+      "image": {
+        "src": "/assets/photos/lyon-grand-bazar-cordeliers-1900-tramways-anciens-commerces.webp",
+        "alt": "Ancienne carte postale du Grand Bazar de Lyon au début du XXe siècle avec ses façades sculptées, ses marchandises, les tramways et les voitures à cheval.",
+        "width": "1228",
+        "height": "818"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/gros-caillou-croix-rousse-histoire/index.html",
       "city_id": "lyon",
       "city": "Lyon",
