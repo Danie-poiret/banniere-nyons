@@ -1772,6 +1772,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/lille-annees-1980-rue-sec-arembault-commerces-disparus/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-03",
+      "title": "Lille dans les années 1980 : photos de la rue du Sec-Arembault et ses commerces disparus",
+      "summary": "Retrouvez en photos le Lille des années 1980 : rue du Sec-Arembault, Moriss, La Prairie, Maison Lambre, café Le Beaulieu et souvenirs des anciens Lillois.",
+      "image": {
+        "src": "/assets/photos/lille-1980-rue-sec-arembault-anciens-commerces.webp",
+        "alt": "Rue du Sec-Arembault à Lille vers 1980 avec ses jardinières, son pavage décoratif, ses terrasses, la fromagerie La Prairie et ses anciens commerces.",
+        "width": "720",
+        "height": "516"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/manufrance-rue-nationale-magasin-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
