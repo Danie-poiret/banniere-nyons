@@ -107,6 +107,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/anciennes-galeries-lafayette-lyon-cordeliers-photos/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-03",
+      "title": "Lyon autrefois : photos des anciennes Galeries Lafayette des Cordeliers, leur histoire et les souvenirs des Lyonnais",
+      "summary": "Découvrez les photos anciennes des Galeries Lafayette de Lyon aux Cordeliers : escalators en bois, salon de thé, jouets de Noël et souvenirs des Lyonnais.",
+      "image": {
+        "src": "/assets/photos/lyon-premier-gratte-ciel-galeries-lafayette-cordeliers.webp",
+        "alt": "Carte postale ancienne des Galeries Lafayette de Lyon présentées comme le premier gratte-ciel de la ville, à côté de Saint-Bonaventure.",
+        "width": "826",
+        "height": "530"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/anciens-tramways-lyon-train-bleu/index.html",
       "city_id": "lyon",
       "city": "Lyon",
