@@ -362,6 +362,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/lyon-annees-1950-rue-republique-avant-pietonnisation-photos/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-03",
+      "title": "Lyon dans les années 1950 : photos de la rue de la République avant la piétonnisation, le Progrès, le Pathé Palace et les cafés disparus",
+      "summary": "Redécouvrez en photos la rue de la République à Lyon dans les années 1950 : le Progrès, le Pathé Palace, le Café de la Paix et les souvenirs des anciens Lyonnais.",
+      "image": {
+        "src": "/assets/photos/lyon-annees-1950-rue-republique-cafe-paix-voitures.webp",
+        "alt": "Photographie ancienne de la rue de la République à Lyon dans les années 1950 avec le Café de la Paix, les automobiles, les scooters et le cinéma Pathé Palace.",
+        "width": "1200",
+        "height": "828"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/lyon-annees-1970-grand-bazar-pont-lafayette/index.html",
       "city_id": "lyon",
       "city": "Lyon",
