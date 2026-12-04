@@ -4082,6 +4082,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-1904-ballon-petrarque-photo-histoire/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-04",
+      "title": "Avignon autrefois : photo du ballon Le Pétrarque en 1904, place de l'Horloge, et les pionniers de l'aviation en Vaucluse",
+      "summary": "Découvrez la photo du ballon Le Pétrarque à Avignon en 1904, place de l'Horloge, les frères Montgolfier et les débuts de l'aviation en Vaucluse.",
+      "image": {
+        "src": "/assets/photos/avignon-ballon-petrarque-place-horloge-18-juillet-1904.webp",
+        "alt": "Ascension du ballon Le Pétrarque le 18 juillet 1904 devant une foule immense place de l'Horloge à Avignon, avec le Monument du Centenaire.",
+        "width": "1408",
+        "height": "2048"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/avignon-1914-depart-58e-regiment-infanterie/index.html",
       "city_id": "avignon",
       "city": "Avignon",
