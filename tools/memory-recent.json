@@ -107,6 +107,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/ancien-musee-guimet-lyon-photos-histoire/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-04",
+      "title": "Lyon autrefois : photo de l'ancien musée Guimet, les souvenirs du mammouth, des momies et d'un musée que les Lyonnais n'ont jamais oublié",
+      "summary": "Découvrez l'ancien musée Guimet de Lyon : photo ancienne, mammouth de Choulans, momies, souvenirs des Lyonnais et projet de réouverture en 2032-2033.",
+      "image": {
+        "src": "/assets/photos/ancien-musee-guimet-lyon-boulevard-du-nord.webp",
+        "alt": "Ancienne carte postale du musée Guimet de Lyon boulevard du Nord, aujourd'hui boulevard des Belges, avec sa rotonde historique.",
+        "width": "1172",
+        "height": "743"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/anciennes-galeries-lafayette-lyon-cordeliers-photos/index.html",
       "city_id": "lyon",
       "city": "Lyon",
