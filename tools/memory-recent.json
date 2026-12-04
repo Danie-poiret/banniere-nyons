@@ -467,6 +467,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/palais-hiver-lyon-villeurbanne-histoire-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-04",
+      "title": "Lyon autrefois : le Palais d'Hiver, les bals du dimanche, les Beatles, Johnny et les souvenirs du West Side Club",
+      "summary": "Retrouvez l'histoire du Palais d'Hiver de Lyon-Villeurbanne, ses bals, les Beatles, Johnny, le West Side Club et les souvenirs des anciens habitués.",
+      "image": {
+        "src": "/assets/photos/palais-hiver-lyon-bal-boulevard-pommerol.webp",
+        "alt": "Ancienne carte postale d'une soirée au Palais d'Hiver de Lyon, boulevard Pommerol, avec les tables et les guirlandes lumineuses.",
+        "width": "1625",
+        "height": "1056"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/parc-tete-dor-zoo-animaux-autrefois/index.html",
       "city_id": "lyon",
       "city": "Lyon",
