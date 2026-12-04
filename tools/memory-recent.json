@@ -3947,6 +3947,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/ancienne-gare-avignon-photos-omnibus-histoire/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-04",
+      "title": "Avignon autrefois : photo de l'ancienne gare, les omnibus à chevaux, les grands trains et les souvenirs des Avignonnais",
+      "summary": "Découvrez l'ancienne gare d'Avignon en photo : omnibus à chevaux, cheminots du PLM, buffet de la gare, grands trains et souvenirs des Avignonnais.",
+      "image": {
+        "src": "/assets/photos/avignon-ancienne-gare-omnibus-chevaux-1900.webp",
+        "alt": "Ancienne carte postale de la gare d'Avignon avec ses omnibus à chevaux, ses cochers et ses voyageurs au début du XXe siècle.",
+        "width": "1024",
+        "height": "601"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/anciennes-halles-place-pie-commercants/index.html",
       "city_id": "avignon",
       "city": "Avignon",
