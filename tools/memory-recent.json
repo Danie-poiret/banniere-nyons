@@ -257,6 +257,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/cours-de-verdun-lyon-esplanade-jardins-vogue-perrache/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-05",
+      "title": "Lyon autrefois : le cours de Verdun, les jardins de Perrache, la vogue et cette immense esplanade disparue entre le Rhône et la Saône",
+      "summary": "Retrouvez l'ancien cours de Verdun à Lyon, ses jardins, ses vogues, ses cirques et les souvenirs des habitants de Perrache avant les travaux des années 1970.",
+      "image": {
+        "src": "/assets/photos/lyon-cours-de-verdun-perrache-place-carnot-vue-aerienne-ancienne.webp",
+        "alt": "Vue aérienne ancienne du cours de Verdun à Lyon, de ses grandes allées arborées, de la place Carnot et de la gare de Perrache entre le Rhône et la Saône.",
+        "width": "590",
+        "height": "504"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/cours-de-verdun-perrache-autrefois/index.html",
       "city_id": "lyon",
       "city": "Lyon",
