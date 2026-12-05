@@ -3122,6 +3122,21 @@
       }
     },
     {
+      "path": "Histoire-Geo/couvent-saint-cesaire-nyons-histoire/index.html",
+      "city_id": "nyons",
+      "city": "Nyons",
+      "department": "Drôme",
+      "datePublished": "2026-12-05",
+      "title": "Le couvent Saint-Césaire à Nyons : douze siècles d'histoire, des religieuses bénédictines à l'ancien palais de justice",
+      "summary": "Découvrez l'histoire du couvent Saint-Césaire de Nyons, ses religieuses, ses terres, son ancien palais de justice et ses transformations depuis le Moyen Âge.",
+      "image": {
+        "src": "/assets/photos/ancien-couvent-saint-cesaire-nyons-palais-justice.webp",
+        "alt": "Ancienne carte postale du couvent Saint-Césaire de Nyons, devenu palais de justice, avec ses fenêtres, ses volets et des habitants devant l'entrée.",
+        "width": "692",
+        "height": "443"
+      }
+    },
+    {
       "path": "Histoire-Geo/farceurs-quartier-pont-nyons/index.html",
       "city_id": "nyons",
       "city": "Nyons",
