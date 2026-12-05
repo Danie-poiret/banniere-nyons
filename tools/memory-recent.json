@@ -1907,6 +1907,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/parc-poussins-lille-petit-train-nounours/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-05",
+      "title": "Lille autrefois : le parc des Poussins, le petit train de Nounours et les dimanches en famille à la Citadelle",
+      "summary": "Retrouvez l'histoire du parc des Poussins à Lille, du petit train de Nounours, des anciens manèges et des dimanches à la Citadelle jusqu'à sa fermeture en 2017.",
+      "image": {
+        "src": "/assets/photos/petit-train-nounours-citadelle-lille-autrefois.webp",
+        "alt": "Ancien petit train de la Citadelle de Lille avec Nounours et les enfants derrière les fenêtres.",
+        "width": "743",
+        "height": "654"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/patisserie-yanka-lille-rue-nationale/index.html",
       "city_id": "lille",
       "city": "Lille",
