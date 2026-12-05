@@ -4322,6 +4322,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/cafe-tout-va-bien-avignon-histoire-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-05",
+      "title": "Avignon autrefois : le café Tout Va Bien, le piano de Jean Nubel, le juke-box et les copains de la porte de l'Oulle",
+      "summary": "Retrouvez l'histoire du café Tout Va Bien à Avignon, ses anciens patrons, le piano de Jean Nubel, le juke-box et les souvenirs de la porte de l'Oulle.",
+      "image": {
+        "src": "/assets/photos/cafe-tout-va-bien-avignon-incendie.webp",
+        "alt": "Ancien café Tout Va Bien endommagé devant les remparts d'Avignon, près de la porte de l'Oulle.",
+        "width": "632",
+        "height": "364"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/champfleury-avignon-grandes-barres-histoire-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
