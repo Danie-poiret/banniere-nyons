@@ -198,6 +198,7 @@ def plan(root,config=None,extra=None):
     # A newly added historical Article must use a registered city directory.
     # Existing articles (including historical aliases) are frozen exceptions.
     frozen=set(config.get('legacy_allowed_paths',[]))
+    frozen.update(row['path'] for city in cities for row in city['legacy'])
     for region in ('Provence-Alpes-Cote-dAzur','Auvergne-Rhone-Alpes','Hauts-de-France','Histoire-Geo'):
         folder=root/region
         candidates={p.relative_to(root).as_posix() for p in folder.rglob('index.html')} if folder.is_dir() else set()

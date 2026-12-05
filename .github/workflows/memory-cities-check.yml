@@ -52,7 +52,10 @@ jobs:
           chmod +x .git/hooks/pre-push
       - name: Vérifier les villes hors réseau externe
         run: |
+          mkdir -p memory-city-evidence
+          printf 'Démarrage des contrôles Mémoire de France\n' > memory-city-evidence/checks.log
           sudo -n unshare --net -- env PATH="$PATH" PLAYWRIGHT_BROWSERS_PATH="$PLAYWRIGHT_BROWSERS_PATH" bash -euc '
+            exec > >(tee -a memory-city-evidence/checks.log) 2>&1
             ip link set lo up
             export PYTHONDONTWRITEBYTECODE=1
             python -m unittest discover -s tools -p test_memory_recent.py

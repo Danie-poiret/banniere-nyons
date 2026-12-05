@@ -68,6 +68,13 @@ def test():
     def fixture(path):
         address=m.SITE+'/'+path.removesuffix('index.html')
         return '<!doctype html><html lang="fr"><head><title>Essai technique non publié</title><meta name="description" content="Récit technique réservé à la simulation."><link rel="canonical" href="'+address+'"><script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'Article','headline':'Essai technique non publié','datePublished':'2026-10-18','url':address})+'</script></head><body><h1>Essai technique non publié</h1><main><img src="'+image+'" alt="Photographie existante utilisée pour le test" width="100" height="100"><p>Récit réservé au test local.</p></main></body></html>'
+    # Registered legacy URLs remain accepted, but future stray Articles do not.
+    unregistered='Histoire-Geo/article-hors-ville-essai/index.html'
+    try:
+        m.plan(ROOT,config,{unregistered:fixture(unregistered)})
+        raise AssertionError('Unregistered historical Article accepted')
+    except AssertionError as error:
+        assert 'New historical article outside registered city: '+unregistered in str(error)
     target='Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/place-de-l-horloge-essai/index.html'
     updates,future=m.prepare_article(ROOT,config,'avignon','place-de-l-horloge-essai',fixture(target))
     assert classify_new(new_html+[target])==new_articles|{target}
