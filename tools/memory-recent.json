@@ -3692,6 +3692,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/grand-cafe-riche-marseille-canebiere-histoire/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-05",
+      "title": "Marseille autrefois : le Grand Café Riche, ses décors de la Belle Époque, le magasin Colombe et les souvenirs de la Canebière",
+      "summary": "Découvrez le Grand Café Riche de Marseille, ses somptueux décors, sa fermeture en 1953, le magasin Colombe et les souvenirs des anciens Marseillais.",
+      "image": {
+        "src": "/assets/photos/grand-cafe-riche-canebiere-marseille-1906.webp",
+        "alt": "Grand Café Riche à Marseille en 1906, photographié par Fernand Detaille à l'angle de la Canebière et du cours Saint-Louis.",
+        "width": "1072",
+        "height": "706"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/la-plaine-marseille-autrefois-souvenirs/index.html",
       "city_id": "marseille",
       "city": "Marseille",
