@@ -1862,6 +1862,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/macumba-englos-lille-histoire-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-05",
+      "title": "Lille autrefois : le Macumba d'Englos, les dimanches après-midi, Belmondo et cinquante ans de souvenirs sur la piste de danse",
+      "summary": "Retrouvez l'histoire du Macumba d'Englos près de Lille, de 1975 à 2025 : Belmondo, les dimanches dansants, les rencontres et les souvenirs des habitués.",
+      "image": {
+        "src": "/assets/photos/macumba-englos-ancienne-enseigne-lumineuse.webp",
+        "alt": "Ancienne enseigne lumineuse du Macumba d'Englos près de Lille, discothèque historique ouverte en 1975.",
+        "width": "817",
+        "height": "244"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/manufrance-rue-nationale-magasin-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
