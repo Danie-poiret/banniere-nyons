@@ -633,6 +633,19 @@
       "description": "Photographies anciennes et souvenirs d’Aix-en-Provence : À la Ménagère, les frères Girard, les listes de mariage et les anciens commerces aixois.",
       "existing": false,
       "legacy": []
+    },
+    {
+      "id": "strasbourg",
+      "name": "Strasbourg",
+      "path": "Grand-Est/Bas-Rhin/Strasbourg",
+      "department": "Bas-Rhin",
+      "region": "Grand Est",
+      "intro": "Les baraques de la place Broglie, les sapins, les vitrines du Magmod et les trains électriques de Wery : les photographies anciennes font revenir les Noëls strasbourgeois. Ce carnet rassemble les histoires des lieux, des commerces et des habitants de Strasbourg.",
+      "title": "Strasbourg autrefois : commerces, quartiers et souvenirs",
+      "description": "Strasbourg autrefois avec Papy Chris : photographies anciennes, marché de Noël place Broglie, commerces disparus et souvenirs des Strasbourgeois.",
+      "existing": false,
+      "legacy": [],
+      "unified_card_grid": true
     }
   ],
   "legacy_allowed_paths": [
@@ -739,6 +752,8 @@
     "Auvergne-Rhone-Alpes/index.html",
     "Ile-de-France/index.html",
     "Ile-de-France/Paris/index.html",
-    "Hauts-de-France/Pas-de-Calais/index.html"
+    "Hauts-de-France/Pas-de-Calais/index.html",
+    "Grand-Est/index.html",
+    "Grand-Est/Bas-Rhin/index.html"
   ]
 }
