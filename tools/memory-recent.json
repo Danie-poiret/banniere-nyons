@@ -1667,6 +1667,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/galeries-lilloises-lille-histoire-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-06",
+      "title": "Les Galeries Lilloises : l'histoire du grand magasin de la rue Nationale et les souvenirs des Lillois",
+      "summary": "Découvrez l'histoire des Galeries Lilloises, créées en 1894 rue Nationale à Lille, leur architecture, les anciens catalogues et les souvenirs des Lillois.",
+      "image": {
+        "src": "/assets/photos/galeries-lilloises-lille-rue-nationale-ancienne-facade.webp",
+        "alt": "Ancienne photographie des Galeries Lilloises rue Nationale à Lille, avec leur façade monumentale conçue par Albert Baert et l'inscription Nouvelles Galeries.",
+        "width": "1280",
+        "height": "764"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/gare-lille-vers-1925-tramways-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
