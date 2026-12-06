@@ -842,6 +842,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Dunkerque/chantiers-de-france-dunkerque-histoire-souvenirs/index.html",
+      "city_id": "dunkerque",
+      "city": "Dunkerque",
+      "department": "Nord",
+      "datePublished": "2026-12-06",
+      "title": "Dunkerque autrefois : les Ateliers et Chantiers de France, les milliers d'ouvriers, les lancements de navires et la disparition de la Navale",
+      "summary": "Retrouvez l'histoire des Chantiers de France à Dunkerque, les anciens ouvriers, les méthaniers, les lancements de bateaux et la fermeture du chantier en 1987.",
+      "image": {
+        "src": "/assets/photos/chantiers-france-dunkerque-ouvriers-soudage-sous-flux.webp",
+        "alt": "Deux ouvriers des anciens Chantiers de France à Dunkerque utilisent un chariot de soudage automatique sous flux sur une grande tôle d'acier.",
+        "width": "948",
+        "height": "759"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Dunkerque/dunkerque-rue-clemenceau-tramway-beffroi-autrefois/index.html",
       "city_id": "dunkerque",
       "city": "Dunkerque",
