@@ -3392,6 +3392,21 @@
       }
     },
     {
+      "path": "Ile-de-France/Paris/Paris/gibert-joseph-gibert-jeune-paris-histoire-souvenirs/index.html",
+      "city_id": "paris",
+      "city": "Paris",
+      "department": "Paris — département 75",
+      "datePublished": "2026-12-07",
+      "title": "Les librairies Gibert à Paris : l'histoire de Gibert Joseph, Gibert Jeune et les souvenirs des rentrées scolaires",
+      "summary": "Retrouvez l'histoire des librairies Gibert Joseph et Gibert Jeune à Paris depuis 1886, les rentrées scolaires, les livres d'occasion et vos souvenirs.",
+      "image": {
+        "src": "/assets/photos/gibert-joseph-paris-boulevard-saint-michel-rentree-scolaire-1966.webp",
+        "alt": "Rentrée des classes en 1966 devant la papeterie Joseph Gibert boulevard Saint-Michel à Paris, avec les employés en blouse blanche et les fiches rouges.",
+        "width": "922",
+        "height": "640"
+      }
+    },
+    {
       "path": "Ile-de-France/Paris/Paris/jardins-ouvriers-paris-souvenirs/index.html",
       "city_id": "paris",
       "city": "Paris",
