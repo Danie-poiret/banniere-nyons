@@ -3772,13 +3772,13 @@
       "city": "Marseille",
       "department": "Bouches-du-Rhône",
       "datePublished": "2026-10-17",
-      "title": "Marseille vers 1975 : le Centre Bourse et les tours Labourdette",
-      "summary": "Marseille vers 1975 : histoire du chantier du Centre Bourse, des tours Labourdette, des vestiges antiques et des souvenirs du quartier disparu.",
+      "title": "Marseille : les tours Labourdette et le Centre Bourse, l'histoire d'un quartier disparu et les souvenirs des Marseillais",
+      "summary": "Retrouvez l'histoire des tours Labourdette, du Centre Bourse de Marseille, du quartier disparu, des Nouvelles Galeries et du Jardin des Vestiges.",
       "image": {
-        "src": "/assets/photos/centre-bourse-marseille-1975-20261017.webp",
-        "alt": "Vue aérienne du quartier de la Bourse à Marseille vers 1975, avec les trois tours Labourdette, le parking, le Palais de la Bourse et le futur Centre Bourse.",
-        "width": "768",
-        "height": "576"
+        "src": "/assets/photos/marseille-tours-labourdette-ancien-parking-avant-centre-bourse.webp",
+        "alt": "Ancienne vue aérienne de Marseille montrant les trois tours Labourdette, le parking derrière le palais de la Bourse et le Vieux-Port avant l'ouverture du Centre Bourse en 1977.",
+        "width": "858",
+        "height": "580"
       }
     },
     {
@@ -3809,6 +3809,21 @@
         "alt": "Ancienne photographie de nuit du grand magasin Aux Dames de France à Marseille, avec son enseigne lumineuse, ses vitrines décorées et des voitures stationnées devant le bâtiment.",
         "width": "1220",
         "height": "822"
+      }
+    },
+    {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/david-prado-marseille-mouettes-escale-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-07",
+      "title": "Marseille : le David, les glaces aux Mouettes, L'Escale et les souvenirs des plages du Prado autrefois",
+      "summary": "Retrouvez le David de Marseille autrefois, Les Mouettes, L'Escale, le Robinson, La Mer, la casse Castagno et les souvenirs des plages du Prado.",
+      "image": {
+        "src": "/assets/photos/marseille-david-prado-mouettes-ancienne-carte-postale-1960.webp",
+        "alt": "Ancienne carte postale Yvon du rond-point du David à Marseille dans les années 1960, avec les automobiles, les terrasses du Prado et le massif de Marseilleveyre.",
+        "width": "850",
+        "height": "588"
       }
     },
     {
@@ -4727,6 +4742,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/hotel-europe-avignon-histoire-celebrites-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-07",
+      "title": "L'Hôtel d'Europe à Avignon : de Napoléon à Mireille Mathieu, plus de deux siècles d'histoire et de souvenirs",
+      "summary": "Découvrez l'histoire de l'Hôtel d'Europe à Avignon depuis 1799, Catherine Pierron, Victor Hugo, Bob Dylan, Mireille Mathieu et les souvenirs des Avignonnais.",
+      "image": {
+        "src": "/assets/photos/hotel-europe-avignon-ancien-hall-fauteuils-bois.webp",
+        "alt": "Ancienne carte postale du hall de l'Hôtel d'Europe à Avignon avec fauteuils à bascule en bois courbé, petites tables et grands miroirs.",
+        "width": "590",
+        "height": "368"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/inondations-1910-corps-saints-7eme-genie-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
@@ -4784,6 +4814,21 @@
         "alt": "Ancienne librairie Roumanille rue Saint-Agricol à Avignon, avec la grande enseigne J. Roumanille, des livres dans les vitrines et plusieurs présentoirs installés sur le trottoir.",
         "width": "1121",
         "height": "816"
+      }
+    },
+    {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/maison-chabas-avignon-epicerie-fine-histoire-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-07",
+      "title": "La maison Chabas à Avignon : l'ancienne épicerie fine du Vieux-Sextier, sa brandade et les souvenirs des gourmets",
+      "summary": "Retrouvez la maison Chabas à Avignon, ancienne épicerie fine du Vieux-Sextier, sa brandade de morue, sa pâte de homard et les vitrines du 8 décembre.",
+      "image": {
+        "src": "/assets/photos/maison-henri-chabas-avignon-epicerie-fine-vieux-sextier.webp",
+        "alt": "Ancienne devanture de l'épicerie fine Henri Chabas au 13 rue du Vieux-Sextier à Avignon, spécialisée dans les plats cuisinés et la brandade de morue.",
+        "width": "1122",
+        "height": "810"
       }
     },
     {
