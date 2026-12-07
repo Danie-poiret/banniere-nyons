@@ -1982,6 +1982,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/paon-dor-lille-histoire-madame-croque-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-07",
+      "title": "Le Paon d'Or à Lille : plus d'un siècle d'histoire, les croque-monsieur de Madame Croque et les souvenirs de la place de Béthune",
+      "summary": "Découvrez l'histoire du Paon d'Or à Lille, la famille Gellez, Madame Croque, les sorties au Gaumont et les souvenirs de la place de Béthune.",
+      "image": {
+        "src": "/assets/photos/cafe-paon-dor-lille-garby-gellez-place-bethune-annees-1920.webp",
+        "alt": "Ancienne carte postale du café du Paon d'Or appartenant à F. Garby-Gellez, place de Béthune et rue de l'Hôpital-Militaire à Lille.",
+        "width": "725",
+        "height": "1062"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/parc-poussins-lille-petit-train-nounours/index.html",
       "city_id": "lille",
       "city": "Lille",
