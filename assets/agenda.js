@@ -1,3 +1,7 @@
+/* Mémoire de France keeps only its contact and Nyons links in the footer. */
+function isNyonsMemoryPage(){
+  return !!document.querySelector('body.memory-article-page, body.region-memory, .memory-breadcrumb');
+}
 
 /* Hotel guide in accommodation fact-sheet menus, including future sheets. */
 (function installNyonsHotelGuideLink(){
@@ -254,9 +258,9 @@ function nyonsRelatedTopics(route,title){
     const comparison=footer.querySelector('a[href*="vivreanyons.fr"]');
     const homeLinks=footer.querySelector('[data-home-footer-links]');
     const content=document.createElement('div');content.className='wrap site-footer-content';
-    content.innerHTML='<p><strong>Me contacter <a href="mailto:contact@vivreanyons.fr">contact@vivreanyons.fr</a></strong></p><p><strong>© 2025 VivreAnyons.fr | Votre guide de la vie à Nyons, entre oliveraies centenaires, <a href="https://www.vivreanyons.fr/a-faire-autour-de-Nyons/marches-provencaux/">marché provençal</a> et patrimoine authentique.</strong></p><p class="footer-site-links"><strong><a href="https://www.vivreanyons.fr/">Nyons accueil</a> · <a href="https://www.vivreanyons.fr/toutes-les-pages/">Toutes les pages</a> · <a href="https://www.vivreanyons.fr/memoire-de-france/">Mémoire de France</a> · <a href="https://agenda.vivreanyons.fr/">Agenda de Nyons</a> · <a href="https://agenda.vivreanyons.fr/cinema/">Programme complet cinéma Nyons</a> · <a href="https://agenda.vivreanyons.fr/semaines/">Agenda par semaine</a> · <a href="https://drome.vivreanyons.fr/evenements/">Agenda Drôme</a></strong></p><p><strong>Suivez-nous : <a href="https://www.facebook.com/groups/nyonsaujourdhui" target="_blank" rel="noopener noreferrer">Facebook Nyons</a> - <a href="https://www.facebook.com/tresorsdenyons" target="_blank" rel="noopener noreferrer">Nyons</a></strong></p>';
-    if(comparison){const p=document.createElement('p');p.className='footer-comparison';p.append(comparison);content.append(p);}
-    if(homeLinks) content.append(homeLinks);
+    content.innerHTML=isNyonsMemoryPage() ? "<p><strong>Me contacter <a href=\"mailto:contact@vivreanyons.fr\">contact@vivreanyons.fr</a></strong> - <strong><a href=\"https://www.facebook.com/tresorsdenyons\" target=\"_blank\" rel=\"noopener noreferrer\">Nyons</a></strong></p>" : '<p><strong>Me contacter <a href="mailto:contact@vivreanyons.fr">contact@vivreanyons.fr</a></strong></p><p><strong>© 2025 VivreAnyons.fr | Votre guide de la vie à Nyons, entre oliveraies centenaires, <a href="https://www.vivreanyons.fr/a-faire-autour-de-Nyons/marches-provencaux/">marché provençal</a> et patrimoine authentique.</strong></p><p class="footer-site-links"><strong><a href="https://www.vivreanyons.fr/">Nyons accueil</a> · <a href="https://www.vivreanyons.fr/toutes-les-pages/">Toutes les pages</a> · <a href="https://www.vivreanyons.fr/memoire-de-france/">Mémoire de France</a> · <a href="https://agenda.vivreanyons.fr/">Agenda de Nyons</a> · <a href="https://agenda.vivreanyons.fr/cinema/">Programme complet cinéma Nyons</a> · <a href="https://agenda.vivreanyons.fr/semaines/">Agenda par semaine</a> · <a href="https://drome.vivreanyons.fr/evenements/">Agenda Drôme</a></strong></p><p><strong>Suivez-nous : <a href="https://www.facebook.com/groups/nyonsaujourdhui" target="_blank" rel="noopener noreferrer">Facebook Nyons</a> - <a href="https://www.facebook.com/tresorsdenyons" target="_blank" rel="noopener noreferrer">Nyons</a></strong></p>';
+    if(comparison&&!isNyonsMemoryPage()){const p=document.createElement('p');p.className='footer-comparison';p.append(comparison);content.append(p);}
+    if(homeLinks&&!isNyonsMemoryPage()) content.append(homeLinks);
     footer.replaceChildren(content);
   }
 })();
@@ -572,7 +576,7 @@ document.addEventListener('DOMContentLoaded',()=>{simplifyPontRomanPhotos();load
   document.querySelectorAll('[data-privacy-placeholder] button').forEach(button=>button.addEventListener('click',()=>show(true,button.closest('[data-privacy-placeholder]').dataset.privacyPlaceholder)));
   document.querySelectorAll('[data-open-privacy]').forEach(button=>button.addEventListener('click',()=>show(true)));
   const footer=document.querySelector('footer .wrap');
-  if(footer){
+  if(footer&&!isNyonsMemoryPage()){
     const p=document.createElement('p');p.className='privacy-footer';
     const button=document.createElement('button');button.type='button';button.className='privacy-manage';button.textContent='Gérer mes cookies';button.addEventListener('click',()=>show(true));
     const link=document.createElement('a');link.href=policyUrl;link.textContent='Cookies et confidentialité';
