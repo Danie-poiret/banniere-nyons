@@ -152,6 +152,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/bar-americain-cafe-anglais-lyon-histoire-brioches-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-07",
+      "title": "Lyon : le Bar Américain et le Café Anglais, les brioches chaudes de la rue Grenette et les souvenirs de la rue de la Ré",
+      "summary": "Retrouvez l'ancien Bar Américain de Lyon, ses brioches chaudes, son Café Anglais, ses terrasses et les souvenirs des Lyonnais rue de la République.",
+      "image": {
+        "src": "/assets/photos/ancien-bar-americain-lyon-carte-postale-foule.webp",
+        "alt": "Carte postale ancienne montrant une foule devant le Bar Américain à l'angle de la rue Grenette à Lyon.",
+        "width": "261",
+        "height": "165"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/brasserie-du-tonneau-lyon-rue-republique/index.html",
       "city_id": "lyon",
       "city": "Lyon",
