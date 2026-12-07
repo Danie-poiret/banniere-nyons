@@ -587,6 +587,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/pont-de-la-boucle-lyon-histoire-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-07",
+      "title": "Lyon : l'ancien pont de la Boucle, ses grandes arches métalliques, les dimanches au parc et les souvenirs des Croix-Roussiens",
+      "summary": "Retrouvez l'ancien pont de la Boucle à Lyon, ses arches métalliques, son histoire, sa démolition et les souvenirs des Croix-Roussiens et de la Tête d'Or.",
+      "image": {
+        "src": "/assets/photos/ancien-pont-de-la-boucle-lyon-rhone-brume.webp",
+        "alt": "Photographie ancienne des arches métalliques du pont de la Boucle au-dessus du Rhône à Lyon, avec les coteaux dans la brume.",
+        "width": "526",
+        "height": "705"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/pont-lafayette-fourviere-annees-1960/index.html",
       "city_id": "lyon",
       "city": "Lyon",
