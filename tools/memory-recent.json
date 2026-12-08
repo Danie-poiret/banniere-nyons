@@ -587,6 +587,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/place-des-jacobins-lyon-histoire-fontaine-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-08",
+      "title": "Lyon : la place des Jacobins autrefois, ses anciennes fontaines, ses commerces et les souvenirs des Lyonnais",
+      "summary": "Découvrez l'histoire de la place des Jacobins à Lyon, sa fontaine de 1885, ses anciens commerces, ses photographies et les souvenirs des Lyonnais.",
+      "image": {
+        "src": "/assets/photos/lyon-place-des-jacobins-fontaine-ancienne-photo-vers-1900.webp",
+        "alt": "Fontaine des Jacobins à Lyon avec ses statues, les voitures à cheval, la fabrique de gants Sirand et le Grand Hôtel des Beaux-Arts.",
+        "width": "1036",
+        "height": "737"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/plus-ancienne-photo-lyon-1840-pont-change/index.html",
       "city_id": "lyon",
       "city": "Lyon",
