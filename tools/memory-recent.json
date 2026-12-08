@@ -602,6 +602,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/place-des-terreaux-lyon-fontaine-bartholdi-histoire-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-08",
+      "title": "Lyon : la place des Terreaux autrefois, pourquoi a-t-on déplacé la fontaine Bartholdi et que sont devenus ses anciens cafés et cinémas ?",
+      "summary": "Découvrez la place des Terreaux à Lyon autrefois, l'histoire de la fontaine Bartholdi, son déplacement, ses anciens cafés, cinémas et souvenirs lyonnais.",
+      "image": {
+        "src": "/assets/photos/lyon-place-terreaux-fontaine-bartholdi-annees-1970-bruno-paccard.webp",
+        "alt": "Des Lyonnais assis autour de la fontaine Bartholdi à son ancien emplacement devant le palais Saint-Pierre dans les années 1970.",
+        "width": "816",
+        "height": "540"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/plus-ancienne-photo-lyon-1840-pont-change/index.html",
       "city_id": "lyon",
       "city": "Lyon",
