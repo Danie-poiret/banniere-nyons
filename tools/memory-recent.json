@@ -152,6 +152,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/avenue-de-saxe-lyon-histoire-anciens-commerces-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-08",
+      "title": "Lyon : l'avenue de Saxe en 1910, la « plus longue avenue du monde », ses anciens cinémas, ses marchands de motos et les souvenirs des Lyonnais",
+      "summary": "Retrouvez l'avenue de Saxe à Lyon en 1910, ses anciens cinémas, le garage Atlas, le lycée Marie-Vidalenc et les magasins de motos des années 1980.",
+      "image": {
+        "src": "/assets/photos/lyon-avenue-de-saxe-1910-tramway-anciens-commerces.webp",
+        "alt": "Ancienne photographie de l'avenue de Saxe à Lyon vers 1910 avec les rails du tramway, les commerces, les immeubles et les passants.",
+        "width": "843",
+        "height": "513"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/bar-americain-cafe-anglais-lyon-histoire-brioches-souvenirs/index.html",
       "city_id": "lyon",
       "city": "Lyon",
