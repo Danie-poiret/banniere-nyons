@@ -5132,6 +5132,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/prison-sainte-anne-avignon-histoire-cour-des-doms-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-08",
+      "title": "Avignon : l'ancienne prison Sainte-Anne, les familles qui criaient depuis le Rocher des Doms et les secrets de la Banasterie",
+      "summary": "Découvrez l'ancienne prison Sainte-Anne d'Avignon, les familles du Rocher des Doms, le mur des offrandes et sa transformation en Cour des Doms.",
+      "image": {
+        "src": "/assets/photos/avignon-prison-sainte-anne-document-ancien-1903.webp",
+        "alt": "Hommes en uniforme et passants devant une grande porte sur une photographie ancienne d'Avignon datant de 1903.",
+        "width": "559",
+        "height": "357"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/quartier-balance-avant-demolition/index.html",
       "city_id": "avignon",
       "city": "Avignon",
