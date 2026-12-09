@@ -4907,6 +4907,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/hopital-sainte-marthe-avignon-histoire-maternite-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-09",
+      "title": "Avignon : l'ancien hôpital Sainte-Marthe, sa maternité, ses médecins et les souvenirs de plus de six siècles d'histoire",
+      "summary": "Retrouvez l'histoire de l'hôpital Sainte-Marthe d'Avignon, son ancienne maternité, sa pharmacie, ses médecins et les souvenirs de ses anciens patients.",
+      "image": {
+        "src": "/assets/photos/avignon-ancien-hopital-sainte-marthe-facade-grilles-photo-ancienne.webp",
+        "alt": "Ancienne photographie en noir et blanc de l'hôpital Sainte-Marthe à Avignon, avec sa façade monumentale, ses grilles, ses platanes et une automobile ancienne.",
+        "width": "746",
+        "height": "495"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/hotel-boutier-avignon-place-horloge/index.html",
       "city_id": "avignon",
       "city": "Avignon",
