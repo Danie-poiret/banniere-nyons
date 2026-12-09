@@ -1137,6 +1137,19 @@
         "width": 535,
         "height": 421
       }
+    },
+    {
+      "url": "/a-faire-autour-de-Nyons/visan/",
+      "title": "Visan, un village de caractère au cœur de l'Enclave des Papes, entre vieilles pierres, vignes et truffes",
+      "description": "Découvrez Visan à 20 minutes de Nyons : vieux village, Maison Bulle, chapelles, randonnée, marché provençal, restaurants et domaines viticoles.",
+      "group": "villages",
+      "seasons": [],
+      "image": {
+        "src": "/assets/photos/visan-village-vue-aerienne-enclave-des-papes.webp",
+        "alt": "Visan, village historique de l’Enclave des Papes.",
+        "width": 435,
+        "height": 450
+      }
     }
   ],
   "featured": [
