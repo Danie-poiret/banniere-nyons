@@ -3992,6 +3992,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/jardin-zoologique-marseille-longchamp-poupoule-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-09",
+      "title": "Marseille : l'ancien jardin zoologique de Longchamp, Poupoule, les promenades du jeudi et les souvenirs des petits Marseillais",
+      "summary": "Retrouvez l'ancien zoo de Marseille au palais Longchamp : l'éléphante Poupoule, les dauphins, son histoire de 1855 à 1987 et les souvenirs des Marseillais.",
+      "image": {
+        "src": "/assets/photos/marseille-ancien-jardin-zoologique-longchamp-elephant-pavillon-carte-postale.webp",
+        "alt": "Ancienne carte postale du jardin zoologique de Marseille montrant un éléphant levant sa trompe devant son pavillon et des visiteurs derrière les grilles.",
+        "width": "1168",
+        "height": "743"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/la-plaine-marseille-autrefois-souvenirs/index.html",
       "city_id": "marseille",
       "city": "Marseille",
