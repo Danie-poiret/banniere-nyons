@@ -122,6 +122,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/ancien-palais-des-congres-lyon-cinema-bowling-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-10",
+      "title": "Lyon : l'ancien Palais des Congrès, son cinéma géant, son bowling et les souvenirs des Lyonnais de 1962 à 1996",
+      "summary": "Retrouvez l'ancien Palais des Congrès de Lyon, son cinéma géant en 70 mm, son bowling, les films mythiques et les souvenirs des Lyonnais de 1962 à 1996.",
+      "image": {
+        "src": "/assets/photos/cinema-geant-palais-des-congres-lyon-ecran-70mm.webp",
+        "alt": "Ancienne salle de cinéma du Palais des Congrès de Lyon avec ses centaines de fauteuils et son immense écran panoramique",
+        "width": "550",
+        "height": "355"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/anciennes-galeries-lafayette-lyon-cordeliers-photos/index.html",
       "city_id": "lyon",
       "city": "Lyon",
