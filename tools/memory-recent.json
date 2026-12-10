@@ -527,6 +527,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/mere-vittet-lyon-perrache-histoire-restaurant-souvenirs/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-10",
+      "title": "Lyon : la Mère Vittet, sa célèbre gratinée à cinq heures du matin et les souvenirs des nuits lyonnaises à Perrache",
+      "summary": "Retrouvez l'histoire de la Mère Vittet à Lyon, sa brasserie ouverte toute la nuit, sa célèbre gratinée, ses anciens chefs et les souvenirs de Perrache.",
+      "image": {
+        "src": "/assets/photos/mere-vittet-lyon-perrache-ancienne-brasserie.webp",
+        "alt": "Façade de la Mère Vittet à Lyon Perrache avec sa terrasse et son enseigne ouverte jour et nuit 24 heures sur 24",
+        "width": "682",
+        "height": "449"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/opera-lyon-grand-theatre/index.html",
       "city_id": "lyon",
       "city": "Lyon",
