@@ -4397,6 +4397,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/sofitel-marseille-vieux-port-pharo-rowing-histoire-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-10",
+      "title": "Marseille : le Sofitel du Vieux-Port depuis 1976, les anciens bains du Pharo, le Rowing Club et les souvenirs des Marseillais",
+      "summary": "Retrouvez l'histoire du Sofitel Marseille depuis 1976, les anciens bains du Pharo, le Rowing Club, les bateliers et les souvenirs du Vieux-Port.",
+      "image": {
+        "src": "/assets/photos/sofitel-marseille-1976-vieux-port-pharo-rowing-club.webp",
+        "alt": "Ancienne carte postale du Sofitel Marseille avec sa piscine, le Rowing Club, l'anse de la Réserve et la tour du Fanal",
+        "width": "664",
+        "height": "462"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/vieux-port-marseille-1890-dockers/index.html",
       "city_id": "marseille",
       "city": "Marseille",
