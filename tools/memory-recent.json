@@ -842,6 +842,21 @@
       }
     },
     {
+      "path": "Grand-Est/Bas-Rhin/Strasbourg/ancienne-usine-mathis-strasbourg-meinau-matford-citroen/index.html",
+      "city_id": "strasbourg",
+      "city": "Strasbourg",
+      "department": "Bas-Rhin",
+      "datePublished": "2026-12-10",
+      "title": "Strasbourg : les anciennes usines Mathis de la Meinau, les automobiles Matford, le garage Citroën et les souvenirs des ouvriers",
+      "summary": "Retrouvez l'histoire des usines Mathis à Strasbourg depuis 1911, les automobiles Matford, la Meinau, l'ancien garage Citroën et les souvenirs des ouvriers.",
+      "image": {
+        "src": "/assets/photos/ancienne-usine-mathis-strasbourg-ouvriers-avenue-colmar.webp",
+        "alt": "Ancienne photographie de l'usine automobile Mathis à Strasbourg avec ses ouvriers, les drapeaux et les rails du tramway",
+        "width": "1173",
+        "height": "1008"
+      }
+    },
+    {
       "path": "Grand-Est/Bas-Rhin/Strasbourg/marche-noel-strasbourg-autrefois-place-broglie/index.html",
       "city_id": "strasbourg",
       "city": "Strasbourg",
