@@ -1,25 +1,8 @@
 name: Autour de Nyons — préparation et catalogue
+# Actualisations automatiques suspendues à la demande du propriétaire le 11 décembre 2026.
+# Conserver le lancement manuel pour une reprise explicite.
 on:
-  push:
-    branches: [main, 'preview/autour-nyons-*']
-    paths:
-      - 'a-faire-autour-de-Nyons/**'
-      - 'assets/autour-nyons/**'
-      - 'tools/*autour*'
-      - 'tools/publish_generated_pages.py'
-      - 'tools/test_generated_publication.py'
-      - 'tools/templates/autour-nyons.html.tpl'
-      - 'sitemap.xml'
-      - '.github/workflows/autour-nyons.yml'
-  pull_request:
-    paths:
-      - 'a-faire-autour-de-Nyons/**'
-      - 'assets/autour-nyons/**'
-      - 'tools/*autour*'
-      - 'tools/publish_generated_pages.py'
-      - 'tools/test_generated_publication.py'
-      - 'tools/templates/autour-nyons.html.tpl'
-      - '.github/workflows/autour-nyons.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:

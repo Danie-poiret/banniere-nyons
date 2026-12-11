@@ -1,25 +1,8 @@
 name: Stabiliser les composants communs avant affichage
+# Actualisations automatiques suspendues à la demande du propriétaire le 11 décembre 2026.
+# Conserver le lancement manuel pour une reprise explicite.
 on:
-  push:
-    branches: [main]
-    paths: ['**/*.html', 'sitemap.xml', 'assets/agenda.js', 'assets/nyons-partner-banners.js', 'tools/stabilize_layout.cjs', 'tools/layout/**', 'tools/wait_for_layout_writers.py', 'tools/test_wait_for_layout_writers.py', '.github/workflows/stabilize-layout.yml']
   workflow_dispatch:
-  workflow_run:
-    workflows:
-      - Appliquer la mise a jour VivreAnyons
-      - Actualiser uniquement l’accueil de Vivre à Nyons
-      - Actualiser uniquement les cartes du portail immobilier
-      - Compléter le SEO après génération du site
-      - Harmoniser les liens des pages avec le slash final
-      - Autour de Nyons — préparation et catalogue
-      - Actualiser les horaires de bus à Nyons
-      - Actualiser uniquement les manifestations de Nyons
-      - Actualiser et vérifier Nyons en direct
-      - Restaurer les photos originales des fiches
-      - Importer photos Pont Roman
-      - Actualiser et vérifier la météo de Nyons
-    types: [completed]
-    branches: [main]
 permissions:
   contents: write
   pages: write
