@@ -5732,6 +5732,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Cavaillon/la-cigale-cavaillon-cinema-hacienda-histoire/index.html",
+      "city_id": "cavaillon",
+      "city": "Cavaillon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-11",
+      "title": "La Cigale de Cavaillon : cent ans de cinéma, Johnny Hallyday, les bals de L'Hacienda et les souvenirs des Cavaillonnais",
+      "summary": "Retrouvez l'histoire de La Cigale de Cavaillon depuis 1925, Johnny Hallyday, L'Hacienda, La Marotte, Le Structure et les souvenirs des anciens habitants.",
+      "image": {
+        "src": "/assets/photos/cavaillon-cinema-la-cigale-ancien-bal-dancing-facade.webp",
+        "alt": "Ancienne façade du cinéma La Cigale à Cavaillon avec son enseigne de bal-dancing, ses affiches, ses grandes portes et ses platanes.",
+        "width": "2048",
+        "height": "1277"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Cavaillon/place-du-clos-marche-melons-expediteurs-souvenirs/index.html",
       "city_id": "cavaillon",
       "city": "Cavaillon",
