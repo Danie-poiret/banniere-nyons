@@ -4982,6 +4982,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/eglise-sacre-coeur-avignon-rotondes-histoire-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-11",
+      "title": "Avignon : l'ancienne église du Sacré-Cœur, sa coupole disparue, la cité SNCF et les souvenirs du quartier des Rotondes",
+      "summary": "Retrouvez l'ancienne église du Sacré-Cœur d'Avignon, sa coupole disparue, la cité SNCF, l'école des Rotondes et les souvenirs des habitants du quartier.",
+      "image": {
+        "src": "/assets/photos/avignon-1955-ancienne-eglise-sacre-coeur-quartier-rotondes.webp",
+        "alt": "Ancienne photographie du quartier des Rotondes à Avignon vers 1955 avec la coupole de l'église du Sacré-Cœur et la rotonde SNCF",
+        "width": "2048",
+        "height": "1339"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/eglise-saint-ruf-avignon-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
