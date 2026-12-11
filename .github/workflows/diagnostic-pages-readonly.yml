@@ -1,0 +1,58 @@
+name: Diagnostic Pages en lecture seule
+on:
+  push:
+    branches: ['diagnostic/pages-20261211']
+    paths: ['.github/workflows/diagnostic-pages-readonly.yml']
+permissions:
+  contents: read
+  actions: read
+  pages: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Lire l'etat Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, json, os
+          base = 'https://api.github.com/repos/Danie-poiret/banniere-nyons'
+          for path in ['/pages', '/pages/builds/latest', '/pages/deployments/dafbb572a96d6d3c6da78da42f6e468c01918f98', '/pages/deployments/fac34548e66a2a1bf215c711625f1146f2b58599']:
+              req = urllib.request.Request(base + path, headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'})
+              try:
+                  with urllib.request.urlopen(req) as response:
+                      data = json.load(response)
+                  keys = ['status','build_type','cname','html_url','source','error','message','deployment_id','pending_domain_unverified_at','protected_domain_state','https_certificate']
+                  print(path, json.dumps({k:data[k] for k in keys if k in data}, ensure_ascii=False))
+              except urllib.error.HTTPError as error:
+                  print(path, 'HTTP', error.code, error.read().decode()[:1500])
+          PY
+      - name: Telecharger la seule archive du dernier echec
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 48786768152
+          artifact-ids: 16524347038
+          path: ${{ runner.temp }}/pages-diagnostic
+          merge-multiple: true
+      - name: Mesurer le contenu sans extraction du site
+        env:
+          ARTIFACT_ROOT: ${{ runner.temp }}/pages-diagnostic
+        run: |
+          python3 - <<'PY'
+          import pathlib, os, tarfile, json, collections, io
+          root = pathlib.Path(os.environ['ARTIFACT_ROOT'])
+          for archive in root.rglob('*.tar'):
+              with tarfile.open(archive, 'r:*') as tf:
+                  members = tf.getmembers()
+                  files = [m for m in members if m.isfile()]
+                  names = collections.Counter(m.name.lower() for m in files)
+                  print('ARCHIVE', json.dumps({'tar_bytes':archive.stat().st_size, 'files_bytes':sum(m.size for m in files), 'file_count':len(files), 'links':sum(m.issym() or m.islnk() for m in members), 'case_duplicates':[n for n,c in names.items() if c>1], 'largest':[{'name':m.name,'bytes':m.size} for m in sorted(files,key=lambda m:m.size,reverse=True)[:12]]}))
+                  for m in files:
+                      if 'chateau-montplaisir' in m.name and m.name.endswith('.webp'):
+                          payload = tf.extractfile(m).read()
+                          print('MONTPLAISIR_IMAGE', json.dumps({'name':m.name,'bytes':m.size,'riff':payload[:4].decode(), 'webp':payload[8:12].decode(), 'declared_bytes':int.from_bytes(payload[4:8],'little')+8}))
+          PY
