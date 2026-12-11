@@ -5867,6 +5867,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Valreas/place-saint-antoine-valreas-histoire-commerces-souvenirs/index.html",
+      "city_id": "valreas",
+      "city": "Valréas",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-11",
+      "title": "Valréas : la place Saint-Antoine autrefois, les voitures à cheval, le Café de Paris des Lascour et les commerces disparus",
+      "summary": "Retrouvez la place Saint-Antoine à Valréas autrefois, le Café de Paris des Lascour, la chapelle des Vieux-Garçons et les anciens commerces du quartier.",
+      "image": {
+        "src": "/assets/photos/place-saint-antoine-valreas-autrefois-voitures-chevaux.webp",
+        "alt": "Ancienne carte postale de la place Saint-Antoine à Valréas avec ses voitures à cheval, ses maisons anciennes et le clocher de l'église",
+        "width": "1536",
+        "height": "1024"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Valreas/tiro-clas-valreas-usine-souvenirs/index.html",
       "city_id": "valreas",
       "city": "Valréas",
