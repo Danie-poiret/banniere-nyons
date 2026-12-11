@@ -5267,6 +5267,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/marche-aux-bestiaux-avignon-porte-saint-roch/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-11",
+      "title": "Le marché aux bestiaux de la porte Saint-Roch à Avignon : les chevaux, la foire Saint-André, les anciens abattoirs et les trains de bétail",
+      "summary": "Découvrez l'ancien marché aux bestiaux d'Avignon, la porte Saint-Roch, les foires aux chevaux, les abattoirs de la rue Velouterie et l'histoire du PLM.",
+      "image": {
+        "src": "/assets/photos/avignon-porte-saint-roch-marche-couvert-aux-bestiaux-1900.webp",
+        "alt": "Ancienne carte postale du marché aux bestiaux d'Avignon près de la porte Saint-Roch, avec sa grande halle métallique, des chevaux, des charrettes et des platanes.",
+        "width": "1670",
+        "height": "942"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/marche-vieux-fers-place-carmes-avignon/index.html",
       "city_id": "avignon",
       "city": "Avignon",
