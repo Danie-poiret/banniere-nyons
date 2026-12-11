@@ -5912,6 +5912,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Valreas/chateau-montplaisir-valreas-histoire-souterrains/index.html",
+      "city_id": "valreas",
+      "city": "Valréas",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-11",
+      "title": "Le château de Montplaisir à Valréas : la famille Merles, les souterrains, l'orgue du père Marinis et les souvenirs des enfants de la colline",
+      "summary": "Découvrez le château de Montplaisir à Valréas, la famille Merles, ses souterrains, l'orgue du père Marinis et les souvenirs des enfants de la colline.",
+      "image": {
+        "src": "/assets/photos/chateau-montplaisir-valreas-gentilhommiere-famille-merles-autrefois.webp",
+        "alt": "Ancienne vue du château de Montplaisir à Valréas, avec sa façade à fronton triangulaire, ses cyprès, une ferme et deux hommes dans un champ labouré.",
+        "width": "1596",
+        "height": "986"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Valreas/grotte-piedvaurias-valreas-histoire-souvenirs/index.html",
       "city_id": "valreas",
       "city": "Valréas",
