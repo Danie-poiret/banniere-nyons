@@ -19,8 +19,8 @@ jobs:
           python3 - <<'PY'
           import urllib.request, urllib.error, json, os, time, datetime
           base = 'https://api.github.com/repos/Danie-poiret/banniere-nyons'
-          paths = ['/pages','/pages/builds/latest','/pages/deployments/dae666a5f69af53e8f7f559af755a731403cc5f9','/pages/deployments/fac34548e66a2a1bf215c711625f1146f2b58599']
-          for sample in range(3):
+          paths = ['/pages/builds?per_page=30','/pages/deployments/dae666a5f69af53e8f7f559af755a731403cc5f9']
+          for sample in range(1):
               print('SAMPLE',sample,datetime.datetime.now(datetime.timezone.utc).isoformat())
               for path in paths:
                   req = urllib.request.Request(base + path, headers={'Authorization':'Bearer ' + os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
@@ -28,10 +28,12 @@ jobs:
                       with urllib.request.urlopen(req,timeout=20) as response:
                           data=json.load(response)
                           headers={k:response.headers.get(k) for k in ['X-GitHub-Request-Id','X-RateLimit-Limit','X-RateLimit-Remaining','X-RateLimit-Used','Retry-After']}
+                      if isinstance(data,list):
+                          data=[{k:b.get(k) for k in ['status','error','commit','duration','created_at','updated_at']} for b in data]
                       if path=='/pages':
                           data={k:data.get(k) for k in ['status','build_type','cname','source','https_enforced','pending_domain_unverified_at','protected_domain_state','https_certificate']}
                       print('RESPONSE',path,json.dumps({'http':200,'headers':headers,'data':data},ensure_ascii=False))
                   except urllib.error.HTTPError as error:
                       print('RESPONSE',path,json.dumps({'http':error.code,'body':error.read().decode()[:2500]}))
-              if sample<2: time.sleep(15)
+
           PY
