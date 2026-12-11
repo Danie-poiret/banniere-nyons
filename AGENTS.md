@@ -222,3 +222,8 @@ Ce modèle est déjà appliqué à La Grihète, aux Croquettes de Vinsobres, aux
 ## Liens de la rubrique « À découvrir aussi » — 1er décembre 2026
 
 Conserver chaque titre de la liste « À découvrir aussi » comme un vrai lien cliquable. Ne pas supprimer le lien dans cette liste lorsque sa destination apparaît déjà plus haut dans le récit ; cette consigne prévaut sur la déduplication générale pour ce bloc de navigation.
+
+
+## Images — consigne permanente du 11 décembre 2026
+
+Toujours alléger les images en WebP avant publication. Contrôler leur poids et conserver les proportions ainsi que le cadrage complet de l’image fournie. Privilégier une compression WebP optimisée adaptée au Web, plutôt qu’un WebP sans perte inutilement lourd. Conserver l’original fourni comme source de travail ; ne pas publier le PNG ou JPEG lourd lorsque la version WebP allégée convient.
