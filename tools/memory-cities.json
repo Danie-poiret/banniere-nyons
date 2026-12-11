@@ -646,6 +646,19 @@
       "existing": false,
       "legacy": [],
       "unified_card_grid": true
+    },
+    {
+      "id": "guilherand-granges",
+      "name": "Guilherand-Granges",
+      "path": "Auvergne-Rhone-Alpes/Ardeche/Guilherand-Granges",
+      "department": "Ardèche",
+      "region": "Auvergne-Rhône-Alpes",
+      "intro": "Les anciens commerces, le Mammouth, sa cafétéria et le tournage des Valseuses réveillent les souvenirs de Guilherand-Granges. Retrouvez ces lieux et les récits des anciens employés et habitants.",
+      "title": "Guilherand-Granges autrefois : commerces et souvenirs",
+      "description": "Retrouvez Guilherand-Granges autrefois, son ancien Mammouth, le tournage des Valseuses et les souvenirs des employés et habitants.",
+      "existing": false,
+      "legacy": [],
+      "unified_card_grid": true
     }
   ],
   "legacy_allowed_paths": [
@@ -754,6 +767,7 @@
     "Ile-de-France/Paris/index.html",
     "Hauts-de-France/Pas-de-Calais/index.html",
     "Grand-Est/index.html",
-    "Grand-Est/Bas-Rhin/index.html"
+    "Grand-Est/Bas-Rhin/index.html",
+    "Auvergne-Rhone-Alpes/Ardeche/index.html"
   ]
 }

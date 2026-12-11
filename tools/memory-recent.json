@@ -2,6 +2,21 @@
   "version": 1,
   "articles": [
     {
+      "path": "Auvergne-Rhone-Alpes/Ardeche/Guilherand-Granges/mammouth-guilherand-granges-les-valseuses-1973/index.html",
+      "city_id": "guilherand-granges",
+      "city": "Guilherand-Granges",
+      "department": "Ardèche",
+      "datePublished": "2026-12-11",
+      "title": "Le Mammouth de Guilherand-Granges : le tournage des Valseuses en 1973, la cafétéria et les souvenirs des anciens employés",
+      "summary": "Retrouvez le Mammouth de Guilherand-Granges ouvert en 1972, le tournage des Valseuses en 1973, sa cafétéria et les souvenirs des anciens employés.",
+      "image": {
+        "src": "/assets/photos/mammouth-guilherand-granges-gerard-depardieu-les-valseuses-1973.webp",
+        "alt": "Personnage présenté comme Gérard Depardieu devant les anciennes caisses orange de Mammouth, lors d'une scène associée aux Valseuses.",
+        "width": "1619",
+        "height": "971"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Drome/Nyons/college-roumanille-petit-train-souvenirs/index.html",
       "city_id": "nyons",
       "city": "Nyons",
