@@ -947,6 +947,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Dunkerque/ancienne-patinoire-michel-raffoux-dunkerque-souvenirs/index.html",
+      "city_id": "dunkerque",
+      "city": "Dunkerque",
+      "department": "Nord",
+      "datePublished": "2026-12-13",
+      "title": "L'ancienne patinoire Michel-Raffoux de Dunkerque : les Corsaires, les premières amours et les souvenirs de près de cinquante ans sur la glace",
+      "summary": "Retrouve l'ancienne patinoire Michel-Raffoux de Dunkerque, les Corsaires, les soirées sur la glace et les souvenirs des habitués de 1970 à 2019.",
+      "image": {
+        "src": "/assets/photos/dunkerque-ancienne-patinoire-michel-raffoux.webp",
+        "alt": "Intérieur de l'ancienne patinoire Michel-Raffoux de Dunkerque avec sa piste de glace, sa charpente incurvée et ses gradins bleus.",
+        "width": "690",
+        "height": "602"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Dunkerque/aubettes-dunkerque-place-du-minck-autrefois/index.html",
       "city_id": "dunkerque",
       "city": "Dunkerque",
