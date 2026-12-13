@@ -1,0 +1,50 @@
+body.vaucluse-page{background:#f7f4ec;color:#243c2b}
+.vaucluse-hero{background:#e8eddf;border-bottom:1px solid #d5ddca;padding:28px 0 34px}
+.vaucluse-hero .wrap{max-width:1120px}
+.vaucluse-hero .memory-breadcrumb{margin:0 0 24px;color:#516449;font-size:.82rem}
+.vaucluse-hero .memory-breadcrumb span{padding:0 6px}
+.vaucluse-eyebrow{font-weight:750;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:#62754e;margin:0 0 10px}
+.vaucluse-hero h1{font-family:Georgia,serif;font-weight:500;letter-spacing:-.03em;font-size:clamp(2.2rem,4.6vw,4.1rem);line-height:1.08;margin:0 0 18px;color:#24452f;max-width:900px}
+.vaucluse-intro{font-size:1.05rem;line-height:1.8;max-width:760px;margin:0;color:#41543c}
+.vaucluse-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.vaucluse-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border:1px solid #35583b;border-radius:8px;font-weight:700;text-decoration:none;color:#35583b}
+.vaucluse-actions a:first-child{background:#35583b;color:#fff}
+.vaucluse-page main>.wrap{max-width:1120px}
+.vaucluse-page .memory-cities-nav{padding:26px 0 30px;margin:0 0 30px;background:transparent;border:0;border-bottom:1px solid #d9dece;border-radius:0}
+.vaucluse-page .memory-cities-nav h2,.vaucluse-stories h2,.vaucluse-related h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3vw,2.25rem);line-height:1.25;color:#25482e;margin:0 0 12px}
+.vaucluse-page .memory-cities-nav ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:20px 0 0}
+.vaucluse-page .memory-cities-nav li{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #d7ddcb;background:#fffdf8;border-radius:10px;padding:18px 14px;min-width:0}
+.vaucluse-page .memory-cities-nav a{font-size:1rem;font-weight:750;text-decoration:none;color:#2b4a31}
+.vaucluse-page .memory-cities-nav a:after{content:'';position:absolute;inset:0;border-radius:10px}
+.vaucluse-page .memory-cities-nav li:hover{border-color:#6b8659;background:#f0f3e8}
+.vaucluse-page .memory-cities-nav li>span{font-size:.82rem;color:#596d4f;white-space:nowrap}
+.vaucluse-section-intro{max-width:760px;line-height:1.8;margin:0 0 22px;color:#52624b}
+.vaucluse-stories{scroll-margin-top:110px;margin-bottom:44px}
+.vaucluse-filterbar{display:grid;grid-template-columns:minmax(0,1fr) 230px auto;align-items:end;gap:14px;padding:20px;background:#ecefdf;border:1px solid #d8deca;border-radius:12px;margin:24px 0 16px}
+.vaucluse-filterbar label{display:block;font-weight:700;font-size:.85rem;margin-bottom:7px}
+.vaucluse-filterbar input,.vaucluse-filterbar select{box-sizing:border-box;width:100%;height:46px;padding:10px 12px;border:1px solid #b9c5ac;border-radius:7px;background:#fffdf9;font:inherit;color:#253f2c;min-width:0}
+.vaucluse-filterbar button,.vaucluse-more{font:inherit;font-weight:700;min-height:46px;padding:10px 18px;border:1px solid #35583b;border-radius:7px;background:#fffdf9;color:#35583b;cursor:pointer}
+.vaucluse-filterbar button:hover,.vaucluse-more:hover{background:#35583b;color:white}
+.vaucluse-results{font-size:.86rem;color:#586b4d;margin:0 0 20px;min-height:1.5em}
+.vaucluse-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.vaucluse-card{background:#fffdf8;border:1px solid #dce1d2;border-radius:13px;overflow:hidden;min-width:0;box-shadow:0 3px 14px rgba(37,66,33,.035);transition:transform .15s,border-color .15s}
+.vaucluse-card:hover{transform:translateY(-3px);border-color:#8b9b77}
+.vaucluse-card>a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:inherit}
+.vaucluse-card-image{aspect-ratio:16/10;background:#ebe8dd;border-bottom:1px solid #e0e1d6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.vaucluse-card-image img{display:block;width:100%;height:100%;max-height:230px;object-fit:contain}
+.vaucluse-placeholder{font-family:Georgia,serif;font-size:3rem;color:#829272}
+.vaucluse-card-body{display:flex;flex-direction:column;flex:1;padding:20px}
+.vaucluse-card-meta{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:space-between;color:#63764f;font-size:.73rem;font-weight:750;line-height:1.6;margin-bottom:12px}
+.vaucluse-card h3{font-family:Georgia,serif;font-weight:500;font-size:1.23rem;line-height:1.4;margin:0 0 12px;color:#294a31;overflow-wrap:anywhere}
+.vaucluse-card h3:hover{text-decoration:underline;text-underline-offset:3px}
+.vaucluse-card p{line-height:1.75;color:#59624f;font-size:.88rem;margin:0 0 18px}
+.vaucluse-read{font-size:.8rem;font-weight:750;color:#365b3d;margin-top:auto;padding-top:5px}
+.vaucluse-more{display:block;margin:28px auto 0;background:#35583b;color:#fff}
+.vaucluse-empty{padding:28px;background:#fffdf8;border:1px dashed #b5c3a6;border-radius:10px;line-height:1.8}
+.vaucluse-related{padding-top:28px;border-top:1px solid #d9dece;margin:32px 0}
+.vaucluse-related .grid{margin-top:20px}
+.vaucluse-page [hidden]{display:none!important}
+.vaucluse-page :is(a,button,input,select):focus-visible{outline:3px solid #a56934;outline-offset:4px}
+@media(max-width:950px){.vaucluse-page .memory-cities-nav ul{grid-template-columns:repeat(3,minmax(0,1fr))}.vaucluse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vaucluse-filterbar{grid-template-columns:minmax(0,1fr) 190px}.vaucluse-filterbar button{grid-column:1/-1;justify-self:start}}
+@media(max-width:580px){.vaucluse-hero{padding:22px 0 28px}.vaucluse-hero .memory-breadcrumb{margin-bottom:20px}.vaucluse-intro{font-size:.95rem}.vaucluse-actions a{flex:1;padding-inline:12px;font-size:.85rem}.vaucluse-page .memory-cities-nav ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.vaucluse-page .memory-cities-nav li{padding:15px 11px}.vaucluse-page .memory-cities-nav a{font-size:.94rem}.vaucluse-grid{grid-template-columns:minmax(0,1fr);gap:20px}.vaucluse-filterbar{grid-template-columns:minmax(0,1fr);padding:16px;gap:16px}.vaucluse-filterbar button{width:100%}.vaucluse-card-image img{max-height:240px}.vaucluse-card h3{font-size:1.25rem}.vaucluse-card-body{padding:19px}.vaucluse-section-intro{font-size:.93rem}}
+@media(prefers-reduced-motion:reduce){.vaucluse-card{transition:none}.vaucluse-card:hover{transform:none}}
