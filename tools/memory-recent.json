@@ -5612,6 +5612,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/usine-pernod-montfavet-histoire-pastis-scalacta/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-13",
+      "title": "L'ancienne usine Pernod de Montfavet : de la garance à l'absinthe, la naissance de l'Anis Pernod en 1918 et les souvenirs de la laiterie Scalacta",
+      "summary": "Découvre l'ancienne usine Pernod de Montfavet, l'Anis Pernod de 1918, le Château Pernod, la laiterie Scalacta et les souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/avignon-montfavet-ancienne-usine-pernod-distillerie-scalacta.webp",
+        "alt": "Ancienne photographie de l'usine Pernod de Montfavet avec sa grande cheminée industrielle, ses bâtiments, ses tonneaux et cinq personnes dans la cour.",
+        "width": "1264",
+        "height": "941"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/vieux-toits-palais-des-papes-balance/index.html",
       "city_id": "avignon",
       "city": "Avignon",
