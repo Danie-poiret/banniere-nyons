@@ -1150,6 +1150,19 @@
         "width": 435,
         "height": 450
       }
+    },
+    {
+      "url": "/a-faire-autour-de-Nyons/propiac/",
+      "title": "Propiac-les-Bains, un petit village oublié de la Drôme provençale, entre anciennes sources thermales, oliviers et mont Ventoux",
+      "description": "Découvre Propiac-les-Bains près de Nyons : anciens thermes, église Saint-Marcel, randonnées, mont Ventoux, restaurants et hébergements.",
+      "group": "villages",
+      "seasons": [],
+      "image": {
+        "src": "/assets/photos/propiac-vue-generale-village-baronnies.webp",
+        "alt": "Vue panoramique du village de Propiac avec son église Saint-Marcel, ses maisons aux toits de tuiles et ses collines boisées.",
+        "width": 2048,
+        "height": 1536
+      }
     }
   ],
   "featured": [
