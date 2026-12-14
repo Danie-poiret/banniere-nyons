@@ -2222,6 +2222,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/place-deliot-lille-eglise-saint-vincent-de-paul-histoire/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-14",
+      "title": "La place Déliot à Lille : l'église Saint-Vincent-de-Paul détruite en 1983, les anciens commerces et les souvenirs du quartier Moulins",
+      "summary": "Retrouve l'histoire de la place Déliot à Lille-Moulins, de l'église Saint-Vincent-de-Paul détruite en 1983 aux anciens commerces et à la filature Le Blan.",
+      "image": {
+        "src": "/assets/photos/lille-place-deliot-ancienne-eglise-saint-vincent-de-paul.webp",
+        "alt": "Ancienne église Saint-Vincent-de-Paul de Lille-Moulins, place Déliot, avec sa façade de briques, sa rosace, son clocher et des automobiles stationnées devant.",
+        "width": "510",
+        "height": "773"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/place-du-concert-usine-vrau-conservatoire-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
