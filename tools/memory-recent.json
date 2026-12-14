@@ -2312,6 +2312,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/place-rihour-lille-histoire-photos-anciennes/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-14",
+      "title": "La place Rihour à Lille : du palais des ducs de Bourgogne au Prisunic, un siècle de transformations et de souvenirs",
+      "summary": "Retrouve l'histoire de la place Rihour à Lille : palais des ducs de Bourgogne, incendie de 1916, Prisunic, Crédit du Nord, métro et photos anciennes.",
+      "image": {
+        "src": "/assets/photos/lille-place-rihour-prisunic-credit-du-nord.webp",
+        "alt": "Ancienne photographie de la place Rihour à Lille avec le monument aux morts, le palais Rihour, des automobiles anciennes et l'enseigne du Prisunic.",
+        "width": "979",
+        "height": "613"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/place-strasbourg-monument-testelin-sacre-coeur-boulangerie-paul/index.html",
       "city_id": "lille",
       "city": "Lille",
