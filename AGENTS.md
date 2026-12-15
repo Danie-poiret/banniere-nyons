@@ -227,3 +227,10 @@ Conserver chaque titre de la liste « À découvrir aussi » comme un vrai lien 
 ## Images — consigne permanente du 11 décembre 2026
 
 Toujours alléger les images en WebP avant publication. Contrôler leur poids et conserver les proportions ainsi que le cadrage complet de l’image fournie. Privilégier une compression WebP optimisée adaptée au Web, plutôt qu’un WebP sans perte inutilement lourd. Conserver l’original fourni comme source de travail ; ne pas publier le PNG ou JPEG lourd lorsque la version WebP allégée convient.
+
+
+## Provenance des souvenirs et liens des sources — 15 décembre 2026
+
+Consigne explicite du propriétaire : ne jamais parler de Facebook dans le contenu éditorial des articles. Ne pas publier de mention, d’adresse ou de lien vers Facebook dans le récit, les souvenirs, les sources documentaires, les légendes, les métadonnées ou la FAQ, même si cette provenance figure dans le document fourni. Conserver les souvenirs utiles sans nommer leur plateforme d’origine. Cette consigne remplace les anciennes demandes de conserver les liens de discussion locale lorsqu’ils renvoient à Facebook.
+
+Toutes les sources documentaires conservées doivent comporter un véritable lien HTML cliquable. Vérifier également les URL placées à la fin d’un paragraphe descriptif : ne jamais les laisser comme simple texte. Contrôler cette propriété dans le HTML final avant publication.
