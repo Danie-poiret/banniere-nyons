@@ -234,3 +234,12 @@ Toujours alléger les images en WebP avant publication. Contrôler leur poids et
 Consigne explicite du propriétaire : ne jamais parler de Facebook dans le contenu éditorial des articles. Ne pas publier de mention, d’adresse ou de lien vers Facebook dans le récit, les souvenirs, les sources documentaires, les légendes, les métadonnées ou la FAQ, même si cette provenance figure dans le document fourni. Conserver les souvenirs utiles sans nommer leur plateforme d’origine. Cette consigne remplace les anciennes demandes de conserver les liens de discussion locale lorsqu’ils renvoient à Facebook.
 
 Toutes les sources documentaires conservées doivent comporter un véritable lien HTML cliquable. Vérifier également les URL placées à la fin d’un paragraphe descriptif : ne jamais les laisser comme simple texte. Contrôler cette propriété dans le HTML final avant publication.
+
+
+## Style d’écriture de Papy Chris — 15 décembre 2026
+
+Le propriétaire demande de retenir comme modèle son texte « Avignon : qui a connu les blousons noirs de la fontaine Pamard, Le Singe Vert et le glacier Cecchini ? » : un ton chaleureux, direct et concret, des détails de la vie quotidienne, des phrases de longueurs variées et des questions qui donnent envie de raconter ses souvenirs. Ne pas inventer de visite personnelle, de témoin ou de scène.
+
+Pour les textes de publication à copier, reprendre les titres et intertitres en caractères gras Unicode comme dans l’exemple (par exemple « ❤️ 𝗔𝗩𝗜𝗚𝗡𝗢𝗡 »), avec quelques émojis utiles ; le corps reste en écriture normale et lisible. Sur les pages du site, restituer ce gras par la typographie des vrais titres HTML, avec un texte lisible et indexable.
+
+Améliorer la qualité d’écriture en retirant les tics de rédaction des modèles de langage : formules toutes faites, répétitions, transitions automatiques, adjectifs promotionnels et conclusions mécaniques. Varier le rythme naturellement, relier les informations et préférer les noms, lieux, horaires, gestes et objets précis. Garder les faits utiles, les réserves et la voix de Papy Chris ; ne pas promettre un résultat de détection ou d’indétectabilité.
