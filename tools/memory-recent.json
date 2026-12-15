@@ -2192,6 +2192,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/piscine-marx-dormoy-lille-histoire-fermeture/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-15",
+      "title": "Lille : qui a connu la piscine Marx-Dormoy, ses plongeoirs, son restaurant sous l'eau et les mercredis entre copains ? 54 ans de souvenirs",
+      "summary": "Retrouve l'histoire de la piscine Marx-Dormoy à Lille, ses plongeoirs, son restaurant Les Naïades et les souvenirs des nageurs de 1972 à 2026.",
+      "image": {
+        "src": "/assets/photos/lille-piscine-marx-dormoy-construction.webp",
+        "alt": "Photographie ancienne du chantier de construction de la piscine Marx-Dormoy à Lille avec une grue, des échafaudages et la structure en béton du bâtiment.",
+        "width": "571",
+        "height": "517"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/place-antoine-tacq-tramways-annees-60/index.html",
       "city_id": "lille",
       "city": "Lille",
