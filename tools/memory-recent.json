@@ -4742,6 +4742,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/ancien-cinema-le-paris-avignon-rue-henri-fabre/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-17",
+      "title": "Avignon : qui a connu le cinéma Le Paris, ses ouvreuses, son grand balcon et les séances de La Fièvre du samedi soir ?",
+      "summary": "Retrouve l'ancien cinéma Le Paris à Avignon, ses ouvreuses, son grand balcon, les films des années 1980 et son histoire jusqu'au théâtre actuel.",
+      "image": {
+        "src": "/assets/photos/avignon-ancien-cinema-le-paris-rue-henri-fabre-1983.webp",
+        "alt": "Façade de l'ancien cinéma Le Paris et ses trois affiches de films rue Henri-Fabre à Avignon, probablement en 1983.",
+        "width": "473",
+        "height": "516"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/ancien-marche-gros-avignon-magnanen-remparts/index.html",
       "city_id": "avignon",
       "city": "Avignon",
