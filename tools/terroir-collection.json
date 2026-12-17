@@ -151,6 +151,17 @@
       "intro": "Du Picodon aux tartines de tapenade, du pain aux biscuits, des produits simples et des savoir-faire à découvrir avant de passer à table.",
       "items": [
         {
+          "url": "/produits-du-terroir/fromageries-nyons-drome-provencale/",
+          "title": "Fromageries à Nyons et dans la Drôme provençale",
+          "description": "Où trouver les meilleurs fromages du terroir autour de Nyons ? Découvre les producteurs, les fromageries, les spécialités drômoises et mes conseils pour composer un plateau gourmand.",
+          "image": {
+            "src": "/assets/photos/plateau-fromages-pain-terroir-nyons.webp",
+            "alt": "Assiette de petits fromages et de morceaux de pain de campagne sur une table en bois",
+            "width": 421,
+            "height": 358
+          }
+        },
+        {
           "url": "/produits-du-terroir/picodon-fermier/",
           "title": "Le Picodon fermier, petit fromage de caractère",
           "description": "Du lait de chèvre au fromage affiné, découvre le Picodon, son histoire et les pistes pour rencontrer des producteurs ou en trouver autour de Nyons."
