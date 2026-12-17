@@ -4442,6 +4442,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/place-aux-huiles-marseille-ancien-marche-savonneries/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-17",
+      "title": "Marseille : qui a connu la place aux Huiles, son marché provençal, ses savonneries et le parking Shell ?",
+      "summary": "Redécouvre la place aux Huiles à Marseille, son ancien canal, ses savonneries, son marché provençal et les souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/marseille-place-aux-huiles-canal-douane-carte-postale-ancienne.webp",
+        "alt": "Carte postale ancienne de la place aux Huiles à Marseille, avec un voilier, des récipients sur les quais et un pont du canal de la Douane.",
+        "width": "1152",
+        "height": "711"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/plage-catalans-marseille-autrefois-souvenirs/index.html",
       "city_id": "marseille",
       "city": "Marseille",
