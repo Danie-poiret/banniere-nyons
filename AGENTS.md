@@ -243,3 +243,8 @@ Le propriétaire demande de retenir comme modèle son texte « Avignon : qui a c
 Pour les textes de publication à copier, reprendre les titres et intertitres en caractères gras Unicode comme dans l’exemple (par exemple « ❤️ 𝗔𝗩𝗜𝗚𝗡𝗢𝗡 »), avec quelques émojis utiles ; le corps reste en écriture normale et lisible. Sur les pages du site, restituer ce gras par la typographie des vrais titres HTML, avec un texte lisible et indexable.
 
 Améliorer la qualité d’écriture en retirant les tics de rédaction des modèles de langage : formules toutes faites, répétitions, transitions automatiques, adjectifs promotionnels et conclusions mécaniques. Varier le rythme naturellement, relier les informations et préférer les noms, lieux, horaires, gestes et objets précis. Garder les faits utiles, les réserves et la voix de Papy Chris ; ne pas promettre un résultat de détection ou d’indétectabilité.
+
+
+## Voix de Papy Chris — référence Les Ramières, 17 décembre 2026
+
+Le propriétaire donne son récit du camping Les Ramières comme nouvelle référence : conversation de pays, anecdotes fournies au marché du jeudi, objets et lieux précis, phrases de longueurs variées, réponses franches et humour discret (« même la lavande doit pousser plus droite »). Garder cette voix sans transformer chaque article en copie du même canevas. Intégrer naturellement les renseignements pratiques et les liens internes utiles ; les tableaux et les cartes servent le lecteur. Éviter les répétitions de mots-clés, les superlatifs sans preuve et les conclusions automatiques. Ne pas inventer d’expérience personnelle ni de conversation. Adapter les renseignements saisonniers aux sources officielles en conservant les URL existantes. Aucun style ne garantit l’indétectabilité d’un texte assisté.
