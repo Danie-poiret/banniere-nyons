@@ -248,3 +248,12 @@ Améliorer la qualité d’écriture en retirant les tics de rédaction des mod�
 ## Voix de Papy Chris — référence Les Ramières, 17 décembre 2026
 
 Le propriétaire donne son récit du camping Les Ramières comme nouvelle référence : conversation de pays, anecdotes fournies au marché du jeudi, objets et lieux précis, phrases de longueurs variées, réponses franches et humour discret (« même la lavande doit pousser plus droite »). Garder cette voix sans transformer chaque article en copie du même canevas. Intégrer naturellement les renseignements pratiques et les liens internes utiles ; les tableaux et les cartes servent le lecteur. Éviter les répétitions de mots-clés, les superlatifs sans preuve et les conclusions automatiques. Ne pas inventer d’expérience personnelle ni de conversation. Adapter les renseignements saisonniers aux sources officielles en conservant les URL existantes. Aucun style ne garantit l’indétectabilité d’un texte assisté.
+
+
+## Référence d’écriture permanente — fromages de Nyons, 17 décembre 2026
+
+Le propriétaire confirme : « mon dernier texte, c’est ma façon d’écrire, il faut toujours écrire comme cela ». Le guide fourni sur les fromageries, le plateau drômois et les accords avec les vins complète la référence des Ramières et sert de modèle permanent pour les nouveaux textes et les réécritures demandées.
+
+Employer le tutoiement et la voix de Papy Chris : des mots courants, des détails précis, des phrases de longueurs variées, des questions naturelles et des conseils francs. Raconter à partir des gestes et des choses : le panier du marché, le Picodon, le pain à tartiner, le troupeau, la traite, le moulage, le salage. Les phrases courtes apportent leur information (« Prévois du pain pour tartiner »), sans devenir un tic répété. L’humour reste discret.
+
+Conserver les adresses, les noms utiles, les horaires, les réserves et les nuances ; intégrer les liens internes et les tableaux quand ils aident à choisir ou à préparer une sortie. Éviter les envolées publicitaires, les transitions toutes faites, les répétitions de mots-clés et les conclusions automatiques. Ne pas inventer d’expérience personnelle, d’anecdote ou de renseignement pour imiter cette voix. Les articles déjà validés et fournis pour publication gardent leur texte, sauf réécriture demandée.
