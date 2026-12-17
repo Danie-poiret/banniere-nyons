@@ -152,6 +152,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/ancien-prisunic-place-du-pont-lyon-guillotiere/index.html",
+      "city_id": "lyon",
+      "city": "Lyon",
+      "department": "Rhône",
+      "datePublished": "2026-12-17",
+      "title": "Lyon : qui se souvient du Prisunic de la place du Pont, de son escalator en bois et de ses caissières en blouse jaune ?",
+      "summary": "Redécouvre l'ancien Prisunic de la place du Pont à Lyon, son escalator en bois, ses rayons et les souvenirs des habitants de la Guillotière.",
+      "image": {
+        "src": "/assets/photos/lyon-prisunic-place-du-pont-guillotiere.webp",
+        "alt": "Ancienne façade du magasin Prisunic de la place du Pont dans le quartier de la Guillotière à Lyon.",
+        "width": "1825",
+        "height": "2048"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Rhone/Lyon/anciennes-galeries-lafayette-lyon-cordeliers-photos/index.html",
       "city_id": "lyon",
       "city": "Lyon",
