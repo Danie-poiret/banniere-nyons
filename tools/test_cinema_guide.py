@@ -68,5 +68,29 @@ class CinemaGuideTests(unittest.TestCase):
         ss=[s['time'] for s in f['sessions'] if s['date']=='2026-11-03']
         self.assertEqual(ss,['14:30','16:30','18:30'])
 
+    def test_reviewed_programme_copy_and_explicit_archives(self):
+        data=copy.deepcopy(self.data)
+        data['source_pdf']='https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf'
+        f=data['films'][0]
+        f['programme']={'period_start':'2026-12-23','period_end':'2027-01-19','archive_sources':[{'label':'Programme du 21 octobre 2026 au 10 novembre 2026','url':self.data['source_pdf']}]}
+        guide.validate(data)
+        f['sessions'][0]['date']='2026-10-01'
+        with self.assertRaises(ValueError):guide.validate(data)
+
+    def test_special_screening_uses_its_own_time(self):
+        data=copy.deepcopy(self.data);f=data['films'][0]
+        f['special_note']='Ciné gourmand le dimanche à 17 h.'
+        f['sessions'][-1].update(price=5,version='VF — Ciné gourmand')
+        page=guide.render(data,datetime(2026,10,23,18,0,tzinfo=guide.TZ))
+        special=page.split('class="cg-special"',1)[1].split('</div>',1)[0]
+        self.assertIn('25 octobre 2026 à 17 h 00',special)
+        self.assertNotIn('23 octobre 2026 à 19 h 00',special)
+
+    def test_closure_notice_is_distinct_from_expired_fallback(self):
+        data=copy.deepcopy(self.data);data['closure_periods']=[{'label':'Fermeture du 6 au 12 janvier inclus.'}]
+        page=guide.render(data,datetime(2026,10,23,18,0,tzinfo=guide.TZ))
+        self.assertIn('Fermeture du 6 au 12 janvier inclus.',page)
+        self.assertEqual(page.count('class="cg-fallback"'),1)
+
 if __name__=='__main__':unittest.main()
 

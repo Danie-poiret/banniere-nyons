@@ -45,7 +45,10 @@ def film_url(f):
 def validate(data):
     start, end = date.fromisoformat(data['period_start']), date.fromisoformat(data['period_end'])
     verified = date.fromisoformat(data['verified_on'])
-    if end < start or not data['source_pdf'].startswith('https://documents.monnaie-services.com/site_file/EMS0177/'):
+    def trusted_pdf(url):
+        return (url.startswith('https://documents.monnaie-services.com/site_file/EMS0177/')
+                or bool(re.fullmatch(r'https://agenda\.vivreanyons\.fr/assets/documents/programme-arlequin-nyons-[a-z0-9-]+\.pdf',url)))
+    if end < start or not trusted_pdf(data['source_pdf']):
         raise ValueError('Période ou source officielle invalide')
     seen = set()
     for f in data['films']:
@@ -54,10 +57,17 @@ def validate(data):
         seen.add(f['title'])
         period = f.get('programme', data)
         a, b = date.fromisoformat(period['period_start']), date.fromisoformat(period['period_end'])
+        archives=[]
+        for source in period.get('archive_sources',[]):
+            if not trusted_pdf(source.get('url','')):continue
+            dates=re.findall(r'(\d{1,2}) ('+'|'.join(MONTHS[1:])+r') (\d{4})',source.get('label',''))
+            if len(dates)==2:
+                archives.append(tuple(date(int(y),MONTHS.index(m),int(day)) for day,m,y in dates))
         sessions = set()
         for s in f['sessions']:
             dt = stamp(s)
-            if not a <= dt.date() <= b or not re.fullmatch(r'\d{2}:\d{2}', s['time']):
+            in_archive=any(first<=dt.date()<=last for first,last in archives)
+            if not (a <= dt.date() <= b or in_archive) or not re.fullmatch(r'\d{2}:\d{2}', s['time']):
                 raise ValueError('Séance hors période : ' + f['title'])
             key = (s['date'], s['time'])
             if key in sessions:
@@ -79,6 +89,14 @@ def future_films(data, now):
 def when(s):
     return fmt(s['date']) + ' à ' + s['time'].replace(':', ' h ')
 
+def current_notes(f, now):
+    keys = ['special_note', 'price_note']
+    priced = [s for s in f['sessions'] if s.get('price')]
+    # A reprise must not inherit the price/deadline of an archived special evening.
+    if priced and not any(stamp(s) > now for s in priced):
+        keys.remove('price_note')
+    return ' '.join(f[k] for k in keys if f.get(k))
+
 def table(caption, headings, rows, cls=''):
     return '<div class="cg-table ' + cls + '"><table><caption>' + E(caption) + '</caption><thead><tr>' + ''.join('<th scope="col">' + E(h) + '</th>' for h in headings) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
 
@@ -91,6 +109,8 @@ def render(data, now):
     out.append('<p class="cg-fallback"' + ('' if not films else ' hidden') + '>Le prochain programme vérifié n’est pas encore disponible ici. Consulte <a href="' + OFFICIAL + '">le programme et la billetterie de L’Arlequin</a> pour les séances actualisées.</p>')
     out.append('<p class="cg-pdf"' + (' hidden' if expired else '') + '><a href="' + E(data['source_pdf'], quote=True) + '">📄 Programme officiel en PDF — ' + period + '</a></p>')
     out.append('<p><a href="https://agenda.vivreanyons.fr/cinema/">Toutes les fiches cinéma de l’agenda</a> · <a href="https://agenda.vivreanyons.fr/">Les autres sorties à Nyons</a></p><div class="cg-films">')
+    closures=' '.join(p['label'] for p in data.get('closure_periods',[]))
+    if closures:out.insert(-1,'<p class="cg-practical">'+E(closures)+'</p>')
     for f, sessions in films:
         first = sessions[0]
         poster = f.get('poster', '')
@@ -102,13 +122,13 @@ def render(data, now):
         for s in sessions:
             out.append('<li data-session="' + stamp(s).isoformat() + '"><time datetime="' + stamp(s).isoformat() + '">' + when(s) + '</time> · ' + E(s['version']) + (' · ' + E(str(s['price'])) + ' €' if s.get('price') else '') + '</li>')
         out.append('</ul></details>')
-        if f.get('special_note') or f.get('price_note'):
-            out.append('<p class="cg-note">' + E(' '.join(f[k] for k in ('special_note', 'price_note') if f.get(k))) + '</p>')
+        if current_notes(f, now):
+            out.append('<p class="cg-note">' + E(current_notes(f, now)) + '</p>')
         if f.get('poster_credit'):
             out.append('<p class="cg-note">' + E(f['poster_credit']) + '</p>')
         out.append('<div class="cg-actions"><a href="' + film_url(f) + '">Détails du film et séances →</a><a href="' + OFFICIAL + '">🎟️ Séances et réservation sur le site officiel</a></div></section>')
     out.append('</div></section>')
-    out.append('<section id="prochaines-seances"><h2>📅 Les séances des prochains jours</h2><p>Heures locales à Nyons, y compris après le changement d’heure du 25 octobre. Deux films peuvent commencer ensemble : L’Arlequin possède deux salles.</p>')
+    out.append('<section id="prochaines-seances"><h2>📅 Les séances des prochains jours</h2><p>Les heures sont celles de Nyons. Deux films peuvent commencer en même temps : L’Arlequin possède deux salles. Pour les versions et les soirées spéciales, ouvre la fiche du film.</p>')
     all_sessions = sorted(((s, f) for f, sessions in films for s in sessions), key=lambda pair: (stamp(pair[0]), pair[1]['title']))
     days = sorted({s['date'] for s, _ in all_sessions})[:7]
     rows = []
@@ -118,14 +138,18 @@ def render(data, now):
     out.append(table('Les sept prochains jours de projection du programme vérifié', ['Date', 'Heure', 'Film', 'Version'], rows, 'cg-sessions'))
     out.append('<p class="cg-empty"' + ('' if not rows else ' hidden') + '>Aucune séance future vérifiée à afficher. Vérifie les horaires auprès du cinéma.</p></section>')
     out.append('<section id="soirees-cinema"><h2>🌟 Les soirées et événements spéciaux</h2><p>Pour une soirée avec repas, appelle suffisamment tôt. Les horaires d’une séance ordinaire ne donnent pas automatiquement accès à l’animation spéciale.</p>')
-    specials = [(f, ss) for f, ss in films if f.get('special_note') or f.get('price_note') or f.get('price') or f['title'] in ('Scream', 'Suspiria')]
+    specials=[]
+    for f,ss in films:
+        chosen=[s for s in ss if s.get('price')==5 or re.search(r'cin[eé]|avant|soir[eé]e|op[eé]ra',s['version'],re.I)]
+        if not chosen and (f.get('anonymous') or f['title'].startswith('Projection surprise')):chosen=ss
+        if chosen:specials.append((f,chosen))
     for f, ss in specials:
         # Cars has regular screenings as well as its specifically dated animation.
         chosen = [s for s in ss if s.get('price') == 5] if f['title'] == 'Cars' else ss
         if not chosen:
             continue
         s = chosen[0]
-        note = ' '.join(f[k] for k in ('special_note', 'price_note') if f.get(k))
+        note = current_notes(f, now)
         if not note:
             note = ('Ciné-goûter : 5 €, réservation au cinéma.' if f.get('price') == 5 else f.get('age', 'Tarif à confirmer auprès du cinéma.'))
         out.append('<div class="cg-special" data-last-session="' + stamp(chosen[-1]).isoformat() + '"><h3>' + E(f['title']) + '</h3><p><strong>' + when(s) + '</strong> · ' + E(s['version']) + '</p><p>' + E(note) + '</p></div>')
