@@ -1,6 +1,9 @@
 {
-  "checked_at": "2026-12-18T13:55:18.705022+01:00",
+  "checked_at": "2026-12-18T14:24:05.158108+01:00",
   "source": "https://raw.githubusercontent.com/Danie-poiret/agenda-nyons/main/cinema-programme.json",
-  "errors": [],
+  "errors": [
+    "Nouveau PDF détecté : transcription et comparaison requises dans la source cinéma existante."
+  ],
+  "official_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/1053177e3c3fae740e11b449898d301a.pdf",
   "period_end": "2027-01-19"
 }
