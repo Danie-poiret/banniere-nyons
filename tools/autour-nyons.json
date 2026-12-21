@@ -1163,6 +1163,19 @@
         "width": 2048,
         "height": 1536
       }
+    },
+    {
+      "url": "/a-faire-autour-de-Nyons/sault-gorges-de-la-nesque/",
+      "title": "Visiter Sault et les gorges de la Nesque depuis Nyons : une journée entre villages perchés, lavandes et mont Ventoux",
+      "description": "Visite Sault et les gorges de la Nesque depuis Nyons : circuit en voiture, carte, villages perchés, lavandes, randonnées et bonnes adresses.",
+      "group": "villages",
+      "seasons": [],
+      "image": {
+        "src": "/assets/photos/sault-village-panorama-lavande.webp",
+        "alt": "Panorama sur Sault, ses falaises et ses champs de lavande",
+        "width": 450,
+        "height": 377
+      }
     }
   ],
   "featured": [
