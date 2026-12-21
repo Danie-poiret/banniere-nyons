@@ -4232,6 +4232,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/cours-pierre-puget-marseille-histoire-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-21",
+      "title": "Marseille : le cours Pierre-Puget autrefois, ses magnifiques platanes, ses kiosques et cette promenade que les Marseillais regrettent",
+      "summary": "Retrouve l'histoire du cours Pierre-Puget à Marseille depuis 1800, ses anciens platanes, l'école Pigier, la station uvale et les souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/marseille-cours-pierre-puget-ancienne-promenade-1900.webp",
+        "alt": "Ancienne carte postale du cours Pierre-Puget à Marseille avec ses platanes, ses kiosques à journaux et ses passants au début du XXe siècle.",
+        "width": "1999",
+        "height": "1241"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/dames-de-france-marseille-souvenirs/index.html",
       "city_id": "marseille",
       "city": "Marseille",
