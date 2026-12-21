@@ -2702,6 +2702,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/rue-jean-jacques-rousseau-vieux-lille-histoire-souvenirs/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-21",
+      "title": "Lille : la rue Jean-Jacques-Rousseau autrefois, le café Chez Daniel et les souvenirs du Vieux-Lille",
+      "summary": "Redécouvre la rue Jean-Jacques-Rousseau dans le Vieux-Lille, le refuge de l'abbaye de Loos, les anciens cafés et les souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/lille-rue-jean-jacques-rousseau-ancienne-photo-citroen-ds.webp",
+        "alt": "Ancienne photographie de la rue Jean-Jacques-Rousseau dans le Vieux-Lille avec une Citroën DS et le portail du refuge de l'abbaye de Loos.",
+        "width": "781",
+        "height": "504"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/rue-nationale-lille-1950-traction-commerces/index.html",
       "city_id": "lille",
       "city": "Lille",
