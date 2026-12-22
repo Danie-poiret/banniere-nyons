@@ -872,6 +872,21 @@
       }
     },
     {
+      "path": "Grand-Est/Bas-Rhin/Strasbourg/ancien-magasin-jouets-wery-strasbourg/index.html",
+      "city_id": "strasbourg",
+      "city": "Strasbourg",
+      "department": "Bas-Rhin",
+      "datePublished": "2026-12-22",
+      "title": "Strasbourg : l'ancien magasin de jouets Wery, ses trains électriques, son mystérieux puits et les Noëls de notre enfance",
+      "summary": "Retrouve l'ancien magasin Wery à Strasbourg, ses trains électriques, son mystérieux puits, ses jouets et les souvenirs des enfants jusqu'en 1984.",
+      "image": {
+        "src": "/assets/photos/ancien-magasin-jouets-wery-strasbourg-grandes-arcades-1973.webp",
+        "alt": "Ancien magasin de jouets Wery rue des Grandes-Arcades à Strasbourg le 27 septembre 1973, photographie Jacques Weiss.",
+        "width": "910",
+        "height": "617"
+      }
+    },
+    {
       "path": "Grand-Est/Bas-Rhin/Strasbourg/ancienne-usine-mathis-strasbourg-meinau-matford-citroen/index.html",
       "city_id": "strasbourg",
       "city": "Strasbourg",
