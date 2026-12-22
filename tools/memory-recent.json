@@ -962,6 +962,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Dunkerque/ancien-cafe-les-coquillages-malo-terminus-dunkerque/index.html",
+      "city_id": "dunkerque",
+      "city": "Dunkerque",
+      "department": "Nord",
+      "datePublished": "2026-12-22",
+      "title": "Dunkerque autrefois : Les Coquillages à Malo-Terminus, les saucisses-frites, les kiosques et les souvenirs de plage des années 60",
+      "summary": "Retrouve Les Coquillages à Malo-Terminus, les glaces, les saucisses-frites, les kiosques de plage et les souvenirs des Dunkerquois dans les années 60.",
+      "image": {
+        "src": "/assets/photos/ancien-cafe-les-coquillages-malo-terminus-dunkerque-annees-1960.webp",
+        "alt": "Ancien café Les Coquillages avec sa terrasse au bord de la plage de Malo-Terminus à Dunkerque dans les années 1960.",
+        "width": "1024",
+        "height": "657"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Dunkerque/ancien-hotel-de-ville-dunkerque-1896/index.html",
       "city_id": "dunkerque",
       "city": "Dunkerque",
