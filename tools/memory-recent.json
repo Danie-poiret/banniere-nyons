@@ -1352,6 +1352,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/ancien-magasin-chaussures-andre-lille-faidherbe/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-22",
+      "title": "Lille : l'ancien magasin de chaussures André de la rue Faidherbe, les tramways et les commerces de notre enfance",
+      "summary": "Retrouve l'ancien magasin André de Lille, rue Faidherbe, les tramways de 1964, les chaussures de communion et la disparition de l'enseigne en 2026.",
+      "image": {
+        "src": "/assets/photos/lille-ancien-magasin-chaussures-andre-rue-faidherbe-tramways-1964.webp",
+        "alt": "Ancien magasin de chaussures André rue Faidherbe à Lille et tramways verts et crème vers 1964.",
+        "width": "758",
+        "height": "652"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/ancien-stade-henri-jooris/index.html",
       "city_id": "lille",
       "city": "Lille",
@@ -1784,6 +1799,21 @@
         "alt": "Tramway électrique 433 de l'ELRT lors du voyage spécial FACS en janvier 1966 boulevard Carnot à Lille, devant le garage Peugeot",
         "width": "1487",
         "height": "1013"
+      }
+    },
+    {
+      "path": "Hauts-de-France/Nord/Lille/ecole-george-sand-lille-fives-cite-lys-francas/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-22",
+      "title": "Lille-Fives : qui a connu l'école des filles George Sand, les Francas et la cité Lys ?",
+      "summary": "Redécouvre l'ancienne école George Sand de Lille-Fives, les Francas de la rue Malsence, les 70 maisons de la cité Lys et la réouverture de l'école en 2025.",
+      "image": {
+        "src": "/assets/photos/ancienne-ecole-george-sand-rue-malsence-lille-fives.webp",
+        "alt": "Ancienne école de filles George Sand rue Malsence à Lille-Fives avant sa rénovation.",
+        "width": "2048",
+        "height": "1536"
       }
     },
     {
