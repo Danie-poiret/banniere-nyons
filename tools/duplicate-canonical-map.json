@@ -1,26 +1,31 @@
 {
   "approved": "2026-10-14",
-  "scope": "www.vivreanyons.fr only; retain all secondary pages; no redirects",
+  "scope": "www.vivreanyons.fr only; retain secondary URLs; explicitly reported copies forward to their canonical articles",
   "pairs": [
     {
       "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/drome/Piscine-du-Polygone-Valence/",
-      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Drome/Piscine-du-Polygone-Valence/"
+      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Drome/Piscine-du-Polygone-Valence/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/rhone/Fosse-aux-Ours-Lyon/",
-      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Rhone/Fosse-aux-Ours-Lyon/"
+      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Rhone/Fosse-aux-Ours-Lyon/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/drome/Les-Libellules-de-Valence-Sud/",
-      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Drome/Les-Libellules-de-Valence-Sud/"
+      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Drome/Les-Libellules-de-Valence-Sud/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/rhone/TGV-Lyon/",
-      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Rhone/TGV-Lyon/"
+      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Rhone/TGV-Lyon/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/histoire-geo/10-anecdotes-Nyons/",
-      "target": "https://www.vivreanyons.fr/Histoire-Geo/10-anecdotes-Nyons/"
+      "target": "https://www.vivreanyons.fr/Histoire-Geo/10-anecdotes-Nyons/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/histoire-geo/Nyons-autrefois/",
@@ -32,11 +37,13 @@
     },
     {
       "source": "https://www.vivreanyons.fr/histoire-geo/nyons-la-belle-epoque/",
-      "target": "https://www.vivreanyons.fr/Histoire-Geo/nyons-la-belle-epoque/"
+      "target": "https://www.vivreanyons.fr/Histoire-Geo/nyons-la-belle-epoque/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/histoire-geo/savon-nyons/",
-      "target": "https://www.vivreanyons.fr/Histoire-Geo/savon-nyons/"
+      "target": "https://www.vivreanyons.fr/Histoire-Geo/savon-nyons/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/que-faire-autour-de-nyons/caves-nyons/",
@@ -44,7 +51,8 @@
     },
     {
       "source": "https://www.vivreanyons.fr/que-faire-autour-de-nyons/roche-sur-le-buis/",
-      "target": "https://www.vivreanyons.fr/a-faire-autour-de-Nyons/roche-sur-le-buis/"
+      "target": "https://www.vivreanyons.fr/a-faire-autour-de-Nyons/roche-sur-le-buis/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/que-faire-autour-de-nyons/route-lavande/",
@@ -52,7 +60,8 @@
     },
     {
       "source": "https://www.vivreanyons.fr/que-faire-autour-de-nyons/sainte-euphemie/",
-      "target": "https://www.vivreanyons.fr/a-faire-autour-de-Nyons/sainte-euphemie/"
+      "target": "https://www.vivreanyons.fr/a-faire-autour-de-Nyons/sainte-euphemie/",
+      "handling": "html-forward"
     },
     {
       "source": "https://www.vivreanyons.fr/que-faire-autour-de-nyons/via-ferrata-de-buis-les-baronnies/",
@@ -68,7 +77,9 @@
     },
     {
       "source": "https://www.vivreanyons.fr/histoire-de-nyons-en-video/transhumance-nyons/",
-      "target": "https://www.vivreanyons.fr/video-nyons/transhumance-nyons/"
+      "target": "https://www.vivreanyons.fr/video-nyons/transhumance-nyons/",
+      "handling": "html-forward"
     }
-  ]
+  ],
+  "last_reviewed": "2026-12-22"
 }
