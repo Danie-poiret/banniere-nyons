@@ -1,6 +1,7 @@
-"""Keep the 17 approved duplicate pages, but publish one canonical per article.
+"""Publish one canonical per article and forward the reported duplicate addresses.
 
-No redirects, routing, article copy, images or subdomain files are changed.
+Only explicitly selected secondary pages become immediate HTML forwards.
+Primary article copy, images and subdomain files are never replaced.
 This pass runs before the existing sitemap-based SEO harmonizer.
 """
 from pathlib import Path
@@ -84,7 +85,23 @@ def relevant(path):
     parts=Path(path).parts
     return bool(parts) and parts[0] not in EXCLUDED and not any(p.startswith('.') for p in parts)
 
-def transform(files,aliases):
+def forwarding(root=ROOT):
+    data=json.loads((root/'tools/duplicate-canonical-map.json').read_text(encoding='utf-8'))
+    return {urlsplit(p['source']).path:p['target'] for p in data['pairs'] if p.get('handling')=='html-forward'}
+
+def forward_html(title,target):
+    title=html.escape(title);escaped=html.escape(target,quote=True)
+    return ('<!doctype html>\n<html lang="fr"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>'+title+'</title><link rel="canonical" href="'+escaped+'">'
+            '<meta name="robots" content="noindex,follow">'
+            '<meta http-equiv="refresh" content="0;url='+escaped+'">'
+            '<script>location.replace('+json.dumps(target)+'+location.search+location.hash);</script>'
+            '</head><body><main><h1>'+title+'</h1>'
+            '<p>Cette ancienne adresse renvoie vers l’article principal.</p>'
+            '<p><a href="'+escaped+'">Lire l’article</a></p></main></body></html>\n')
+
+def transform(files,aliases,forwards=None):
     result=dict(files)
     for path,source in files.items():
         if path.endswith('.html') and relevant(path):result[path]=update_html(source,path,aliases)
@@ -93,6 +110,14 @@ def transform(files,aliases):
         elif path in ('assets/home-content.json','tools/home-editorial-updates.json','tools/immobilier-portal.json'):
             result[path]=json_urls(source,SITE+'/',aliases)
     result['sitemap.xml']=update_sitemap(files['sitemap.xml'],aliases)
+    for route,target in (forwards or {}).items():
+        if aliases.get(route)!=target:raise ValueError('Forward outside canonical map: '+route)
+        source_path=route.lstrip('/')+'index.html'
+        target_path=urlsplit(target).path.lstrip('/')+'index.html'
+        if source_path==target_path or target_path not in files:raise ValueError('Invalid forward target: '+target)
+        match=re.search(r'<title\b[^>]*>(.*?)</title>',result[target_path],re.I|re.S)
+        if not match:raise ValueError('Missing destination title: '+target)
+        result[source_path]=forward_html(html.unescape(re.sub('<[^>]+>','',match[1])),target)
     return result
 
 class Signals(HTMLParser):
@@ -126,7 +151,7 @@ def install(root=ROOT,check=False,stage=False):
     paths += list((root/'assets').glob('*.js'))
     paths += [root/p for p in ('sitemap.xml','assets/home-content.json','tools/home-editorial-updates.json','tools/immobilier-portal.json') if (root/p).is_file()]
     files={p.relative_to(root).as_posix():p.read_bytes().decode('utf-8') for p in paths}
-    updated=transform(files,aliases);validate(updated,aliases)
+    updated=transform(files,aliases,forwarding(root));validate(updated,aliases)
     changed=[p for p in files if files[p]!=updated[p]]
     if check and changed:raise ValueError('Duplicate SEO corrections pending: '+', '.join(changed))
     if not check:
