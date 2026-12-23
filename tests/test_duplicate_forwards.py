@@ -34,6 +34,30 @@ class DuplicateForwardTests(unittest.TestCase):
         self.assertEqual(c.transform(first,self.aliases,self.forwards),first)
         self.assertEqual(first['sitemap.xml'],self.files['sitemap.xml'])
 
+    def test_section_indexes_only(self):
+        sections=c.forwarding(ROOT,kind='section')
+        self.assertEqual(len(sections),6)
+        for route,target in sections.items():
+            self.assertEqual(self.forwards[route],target)
+            self.assertNotIn(urlsplit(target).path,self.aliases)
+            self.assertEqual(c.remap(route+'index.html?src=a#plan',c.SITE+'/',self.aliases),
+                             urlsplit(target).path+'?src=a#plan')
+            child=route+'autre-page/'
+            self.assertEqual(c.remap(child,c.SITE+'/',self.aliases),child)
+        original=self.files['sitemap.xml']
+        self.files['sitemap.xml']=original.replace('</urlset>',''.join(
+            '<url><loc>'+c.SITE+r+'</loc></url>' for r in sections)+'</urlset>')
+        updated=c.transform(self.files,self.aliases,self.forwards,sections=sections)
+        self.assertEqual(updated['sitemap.xml'],original)
+        for route,target in sections.items():
+            page=updated[route.lstrip('/')+'index.html']
+            self.assertIn('content="0;url='+target+'"',page)
+            self.assertEqual(c.Signals(page).links,[target])
+            self.assertIn('Ouvrir la rubrique',page)
+            self.assertIn('+location.search+location.hash',page)
+        c.validate(updated,self.aliases)
+        self.assertEqual(updated,c.transform(updated,self.aliases,self.forwards,sections=sections))
+
     def test_unregistered_forward_is_rejected(self):
         with self.assertRaisesRegex(ValueError,'outside canonical map'):
             c.transform(self.files,self.aliases,{'/unrelated/':'https://www.vivreanyons.fr/other/'})

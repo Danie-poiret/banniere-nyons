@@ -1,6 +1,6 @@
 {
   "approved": "2026-10-14",
-  "scope": "www.vivreanyons.fr only; retain secondary URLs; explicitly reported copies forward to their canonical articles",
+  "scope": "www.vivreanyons.fr only; retain secondary URLs; explicitly selected articles and sections forward to their canonical pages",
   "pairs": [
     {
       "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/drome/Piscine-du-Polygone-Valence/",
@@ -79,7 +79,43 @@
       "source": "https://www.vivreanyons.fr/histoire-de-nyons-en-video/transhumance-nyons/",
       "target": "https://www.vivreanyons.fr/video-nyons/transhumance-nyons/",
       "handling": "html-forward"
+    },
+    {
+      "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/drome/",
+      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Drome/",
+      "handling": "html-forward",
+      "kind": "section"
+    },
+    {
+      "source": "https://www.vivreanyons.fr/auvergne-rhone-alpes/rhone/",
+      "target": "https://www.vivreanyons.fr/Auvergne-Rhone-Alpes/Rhone/",
+      "handling": "html-forward",
+      "kind": "section"
+    },
+    {
+      "source": "https://www.vivreanyons.fr/histoire-de-nyons-en-video/",
+      "target": "https://www.vivreanyons.fr/video-nyons/",
+      "handling": "html-forward",
+      "kind": "section"
+    },
+    {
+      "source": "https://www.vivreanyons.fr/histoire-geo/",
+      "target": "https://www.vivreanyons.fr/Histoire-Geo/",
+      "handling": "html-forward",
+      "kind": "section"
+    },
+    {
+      "source": "https://www.vivreanyons.fr/que-faire-autour-de-nyons/",
+      "target": "https://www.vivreanyons.fr/a-faire-autour-de-Nyons/",
+      "handling": "html-forward",
+      "kind": "section"
+    },
+    {
+      "source": "https://www.vivreanyons.fr/provence-alpes-cote-dazur/",
+      "target": "https://www.vivreanyons.fr/Provence-Alpes-Cote-dAzur/",
+      "handling": "html-forward",
+      "kind": "section"
     }
   ],
-  "last_reviewed": "2026-12-22"
+  "last_reviewed": "2026-12-23"
 }

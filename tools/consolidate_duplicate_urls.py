@@ -1,4 +1,4 @@
-"""Publish one canonical per article and forward the reported duplicate addresses.
+"""Publish one canonical per page and forward the reported duplicate addresses.
 
 Only explicitly selected secondary pages become immediate HTML forwards.
 Primary article copy, images and subdomain files are never replaced.
@@ -22,7 +22,11 @@ JSON_STRING=re.compile(r'"(?:[^"\\]|\\.)*"')
 def mapping(root=ROOT):
     data=json.loads((root/'tools/duplicate-canonical-map.json').read_text(encoding='utf-8'))
     result={urlsplit(p['source']).path:p['target'] for p in data['pairs']}
-    if len(result)!=17 or len(set(result.values()))!=17:raise ValueError('Expected the 17 approved pairs')
+    if len(result)!=23 or len(set(result.values()))!=23 or len(data['pairs'])!=23:
+        raise ValueError('Expected 17 article pairs and 6 section pairs')
+    sections=[p for p in data['pairs'] if p.get('kind')=='section']
+    if len(sections)!=6 or any(p.get('handling')!='html-forward' for p in sections):
+        raise ValueError('Each of the six old sections must forward immediately')
     for source,target in result.items():
         if not source.endswith('/') or not target.startswith(SITE+'/') or not target.endswith('/') or urlsplit(target).path in result:
             raise ValueError('Unexpected destination or chain')
@@ -85,11 +89,13 @@ def relevant(path):
     parts=Path(path).parts
     return bool(parts) and parts[0] not in EXCLUDED and not any(p.startswith('.') for p in parts)
 
-def forwarding(root=ROOT):
+def forwarding(root=ROOT,*,kind=None):
     data=json.loads((root/'tools/duplicate-canonical-map.json').read_text(encoding='utf-8'))
-    return {urlsplit(p['source']).path:p['target'] for p in data['pairs'] if p.get('handling')=='html-forward'}
+    return {urlsplit(p['source']).path:p['target'] for p in data['pairs'] if p.get('handling')=='html-forward' and (kind is None or p.get('kind')==kind)}
 
-def forward_html(title,target):
+def forward_html(title,target,*,section=False):
+    destination='la rubrique' if section else 'l’article principal'
+    label='Ouvrir la rubrique' if section else 'Lire l’article'
     title=html.escape(title);escaped=html.escape(target,quote=True)
     return ('<!doctype html>\n<html lang="fr"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -98,10 +104,10 @@ def forward_html(title,target):
             '<meta http-equiv="refresh" content="0;url='+escaped+'">'
             '<script>location.replace('+json.dumps(target)+'+location.search+location.hash);</script>'
             '</head><body><main><h1>'+title+'</h1>'
-            '<p>Cette ancienne adresse renvoie vers l’article principal.</p>'
-            '<p><a href="'+escaped+'">Lire l’article</a></p></main></body></html>\n')
+            '<p>Cette ancienne adresse renvoie vers '+destination+'.</p>'
+            '<p><a href="'+escaped+'">'+label+'</a></p></main></body></html>\n')
 
-def transform(files,aliases,forwards=None):
+def transform(files,aliases,forwards=None,*,sections=()):
     result=dict(files)
     for path,source in files.items():
         if path.endswith('.html') and relevant(path):result[path]=update_html(source,path,aliases)
@@ -117,7 +123,7 @@ def transform(files,aliases,forwards=None):
         if source_path==target_path or target_path not in files:raise ValueError('Invalid forward target: '+target)
         match=re.search(r'<title\b[^>]*>(.*?)</title>',result[target_path],re.I|re.S)
         if not match:raise ValueError('Missing destination title: '+target)
-        result[source_path]=forward_html(html.unescape(re.sub('<[^>]+>','',match[1])),target)
+        result[source_path]=forward_html(html.unescape(re.sub('<[^>]+>','',match[1])),target,section=route in sections)
     return result
 
 class Signals(HTMLParser):
@@ -143,7 +149,7 @@ def validate(files,aliases):
             for raw in Signals(source).links:
                 if remap(raw,base,aliases)!=raw:errors.append('Secondary internal link '+path+': '+raw)
     if errors:raise ValueError('\n'.join(errors))
-    return {'pairs':len(aliases),'checked_pages':34,'sitemap_urls':len(urls)}
+    return {'pairs':len(aliases),'checked_pages':2*len(aliases),'sitemap_urls':len(urls)}
 
 def install(root=ROOT,check=False,stage=False):
     root=Path(root);aliases=mapping(root)
@@ -151,14 +157,15 @@ def install(root=ROOT,check=False,stage=False):
     paths += list((root/'assets').glob('*.js'))
     paths += [root/p for p in ('sitemap.xml','assets/home-content.json','tools/home-editorial-updates.json','tools/immobilier-portal.json') if (root/p).is_file()]
     files={p.relative_to(root).as_posix():p.read_bytes().decode('utf-8') for p in paths}
-    updated=transform(files,aliases,forwarding(root));validate(updated,aliases)
+    updated=transform(files,aliases,forwarding(root),sections=forwarding(root,kind='section'))
+    validate(updated,aliases)
     changed=[p for p in files if files[p]!=updated[p]]
     if check and changed:raise ValueError('Duplicate SEO corrections pending: '+', '.join(changed))
     if not check:
         for p in changed:
             (root/p).write_bytes(updated[p].encode('utf-8'))
             if stage:subprocess.run(['git','add','--',p],cwd=root,check=True)
-    print(json.dumps({'duplicate_canonical_pages':17,'changed_files':len(changed),'sitemap_urls':len(ET.fromstring(updated['sitemap.xml']).findall('{*}url/{*}loc'))}))
+    print(json.dumps({'duplicate_canonical_pages':len(aliases),'changed_files':len(changed),'sitemap_urls':len(ET.fromstring(updated['sitemap.xml']).findall('{*}url/{*}loc'))}))
     return changed
 
 if __name__=='__main__':
