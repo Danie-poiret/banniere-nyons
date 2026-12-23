@@ -2237,6 +2237,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/mont-de-terre-lille-fives-autrefois/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-23",
+      "title": "Lille-Fives : le Mont-de-Terre autrefois, le cinéma Splendid, la baraque à frites et les anciens commerces",
+      "summary": "Redécouvre le Mont-de-Terre à Lille-Fives, l'ancien cinéma Splendid, la Ruche, la baraque à frites et les souvenirs des commerces du quartier.",
+      "image": {
+        "src": "/assets/photos/mont-de-terre-lille-fives-ancien-cinema-splendid.webp",
+        "alt": "Ancienne photographie de la place du Mont-de-Terre à Lille-Fives avec le cinéma Splendid, les commerces et les voitures stationnées.",
+        "width": "907",
+        "height": "563"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/paon-dor-lille-histoire-madame-croque-souvenirs/index.html",
       "city_id": "lille",
       "city": "Lille",
@@ -5459,6 +5474,21 @@
         "alt": "Cinq danseurs en costumes comtadins au bord du Rhône devant le pont Saint-Bénézet à Avignon, vers 1960",
         "width": "1448",
         "height": "1086"
+      }
+    },
+    {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/fontaine-pamard-avignon/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-23",
+      "title": "Avignon : la fontaine Pamard, les blousons noirs, le glacier Cecchini et les souvenirs de la rue de la République",
+      "summary": "Retrouve l'histoire de la fontaine Pamard à Avignon, les blousons noirs, le glacier Cecchini, le Singe Vert et les souvenirs de la rue de la République.",
+      "image": {
+        "src": "/assets/photos/avignon-fontaine-pamard-rue-republique-photo-ancienne.webp",
+        "alt": "Photographie ancienne de la fontaine Pamard à Avignon, avec son buste, sa grille et des passants rue de la République.",
+        "width": "640",
+        "height": "452"
       }
     },
     {
