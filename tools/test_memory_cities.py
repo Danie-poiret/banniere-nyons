@@ -7,6 +7,28 @@ import update_memory_cities as m
 ROOT=Path(__file__).resolve().parents[1]
 BASE='3c6e736195d28c0a53ea6df6d11ae7125d73a2df'
 
+# Only the six approved section indexes may change their historical canonical.
+# Never apply this mapping by prefix to an article or a test mirror.
+SECTION_MOVES={
+    'auvergne-rhone-alpes/drome/index.html':'Auvergne-Rhone-Alpes/Drome/index.html',
+    'auvergne-rhone-alpes/rhone/index.html':'Auvergne-Rhone-Alpes/Rhone/index.html',
+    'histoire-de-nyons-en-video/index.html':'video-nyons/index.html',
+    'histoire-geo/index.html':'Histoire-Geo/index.html',
+    'que-faire-autour-de-nyons/index.html':'a-faire-autour-de-Nyons/index.html',
+    'provence-alpes-cote-dazur/index.html':'Provence-Alpes-Cote-dAzur/index.html',
+}
+
+def check_historical_canonical(path,old_canonical,page):
+    current=page.xpath('//link[@rel="canonical"]/@href')
+    if path in SECTION_MOVES:
+        target=m.SITE+m.url(SECTION_MOVES[path])
+        assert old_canonical==[m.SITE+m.url(path)],'Unexpected former section URL: '+path
+        assert current==[target],'Wrong canonical for moved section: '+path
+        assert page.xpath('//meta[@http-equiv="refresh"]/@content')==['0;url='+target],path
+        assert page.xpath('//main//a/@href')==[target],path
+    else:
+        assert current==old_canonical,'An old canonical changed: '+path
+
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 
 def inventory():
@@ -24,6 +46,7 @@ def test():
         'Provence-Alpes-Cote-dAzur/index.html','Provence-Alpes-Cote-dAzur/Vaucluse/index.html','Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/index.html',
         'Hauts-de-France/index.html','Hauts-de-France/Nord/index.html'}
     oldpaths=git('ls-tree','-r','--name-only',BASE).decode().splitlines()
+    assert set(SECTION_MOVES)<=set(oldpaths),'Unknown historical section index'
     protected=[p for p in oldpaths if p.endswith('.html') and p not in nav]
     changed=set(git('diff','--name-only',BASE,'HEAD').decode().splitlines())
     # Check URL/canonical permanence, while allowing later, explicitly edited
@@ -35,8 +58,8 @@ def test():
         batch.stdin.write((BASE+':'+path+'\n').encode());batch.stdin.flush()
         header=batch.stdout.readline();size=int(header.split()[2]);original=batch.stdout.read(size).decode('utf-8');batch.stdout.read(1)
         old_canonical=html.fromstring(original).xpath('//link[@rel="canonical"]/@href')
-        current=html.fromstring((ROOT/path).read_text(encoding='utf-8')).xpath('//link[@rel="canonical"]/@href')
-        assert current==old_canonical,'An old canonical changed: '+path
+        page=html.fromstring((ROOT/path).read_text(encoding='utf-8'))
+        check_historical_canonical(path,old_canonical,page)
     batch.stdin.close();assert batch.wait()==0
     expected_cities={c['path']+'/index.html' for c in config['cities'] if not c['existing']}
     historical_regions={c['path'].split('/')[0] for c in config['cities']}|{'Histoire-Geo'}
