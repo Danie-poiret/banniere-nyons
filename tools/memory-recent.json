@@ -3767,6 +3767,21 @@
       }
     },
     {
+      "path": "Ile-de-France/Paris/Paris/ancienne-gare-montparnasse-paris-autrefois/index.html",
+      "city_id": "paris",
+      "city": "Paris",
+      "department": "Paris — département 75",
+      "datePublished": "2026-12-24",
+      "title": "Paris : l'ancienne gare Montparnasse, démolie en 1969 pour laisser place à la tour et au centre commercial",
+      "summary": "Redécouvre l'ancienne gare Montparnasse à Paris, son accident de 1895, le cinéma Cinéac, sa démolition en 1969 et les souvenirs des Parisiens.",
+      "image": {
+        "src": "/assets/photos/ancienne-gare-montparnasse-paris-avant-apres.webp",
+        "alt": "Ancienne gare Montparnasse au début du XXe siècle et centre commercial construit à son emplacement à Paris.",
+        "width": "526",
+        "height": "675"
+      }
+    },
+    {
       "path": "Ile-de-France/Paris/Paris/beaubourg-paris-chantier-annees-1970/index.html",
       "city_id": "paris",
       "city": "Paris",
