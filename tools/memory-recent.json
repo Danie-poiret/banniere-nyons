@@ -3782,6 +3782,21 @@
       }
     },
     {
+      "path": "Ile-de-France/Paris/Paris/ancienne-samaritaine-paris-histoire-souvenirs/index.html",
+      "city_id": "paris",
+      "city": "Paris",
+      "department": "Paris — département 75",
+      "datePublished": "2026-12-24",
+      "title": "Paris : l'ancienne Samaritaine, quand on trouvait vraiment de tout, des bons de la Semeuse à la terrasse panoramique",
+      "summary": "Redécouvre l'ancienne Samaritaine de Paris, son entrée Art nouveau, les bons de la Semeuse, ses rayons, sa terrasse et les souvenirs des Parisiens.",
+      "image": {
+        "src": "/assets/photos/ancienne-entree-samaritaine-paris-rue-monnaie-1910.webp",
+        "alt": "Ancienne entrée Art nouveau de la Samaritaine au 9 rue de la Monnaie à Paris vers 1910.",
+        "width": "525",
+        "height": "720"
+      }
+    },
+    {
       "path": "Ile-de-France/Paris/Paris/beaubourg-paris-chantier-annees-1970/index.html",
       "city_id": "paris",
       "city": "Paris",
