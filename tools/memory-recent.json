@@ -4547,6 +4547,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/jarret-marseille-ancienne-riviere-rocade-histoire-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-27",
+      "title": "Marseille : le Jarret avant le béton, ses anciens ponts, ses moulins et les souvenirs des Marseillais",
+      "summary": "Redécouvre l'histoire du Jarret à Marseille, l'ancienne rivière recouverte dès 1954, ses ponts, ses moulins et les souvenirs des Marseillais.",
+      "image": {
+        "src": "/assets/photos/ancienne-rocade-jarret-marseille-boulevard-sakakini.webp",
+        "alt": "Vue ancienne de la rocade du Jarret à Marseille avec les immeubles, les automobiles et les terre-pleins arborés du boulevard Sakakini.",
+        "width": "900",
+        "height": "619"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/la-plaine-marseille-autrefois-souvenirs/index.html",
       "city_id": "marseille",
       "city": "Marseille",
