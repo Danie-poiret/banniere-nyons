@@ -5567,6 +5567,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/foire-saint-andre-avignon-histoire-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-27",
+      "title": "Avignon : la grande foire de la Saint-André, des marchands de chevaux aux casseurs de vaisselle",
+      "summary": "Redécouvre la foire Saint-André d'Avignon depuis 1243 : marchands de chevaux, camelots, manèges, anciens commerces et souvenirs des Avignonnais.",
+      "image": {
+        "src": "/assets/photos/ancienne-foire-saint-andre-avignon-rue-republique.webp",
+        "alt": "Deux photographies anciennes de la foire Saint-André à Avignon montrant les étals des forains et la foule dans les rues commerçantes.",
+        "width": "995",
+        "height": "651"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/fontaine-pamard-avignon/index.html",
       "city_id": "avignon",
       "city": "Avignon",
