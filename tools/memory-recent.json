@@ -6167,6 +6167,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Carpentras/berlingots-eysseric-carpentras-histoire-souvenirs/index.html",
+      "city_id": "carpentras",
+      "city": "Carpentras",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-27",
+      "title": "Carpentras : les anciens berlingots Eysséric, les boîtes en fer et les souvenirs des gamins de l'école du Sud",
+      "summary": "Découvre l'histoire des berlingots Eysséric de Carpentras, de l'ancienne fabrique fondée en 1851 aux boîtes en fer et aux souvenirs des habitants.",
+      "image": {
+        "src": "/assets/photos/ancienne-boite-berlingots-eysseric-carpentras.webp",
+        "alt": "Ancienne boîte métallique dorée des berlingots Eysséric de Carpentras avec les médailles d'Angers 1864 et Paris 1875.",
+        "width": "526",
+        "height": "511"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Carpentras/carpentras-1909-guillotine-remy-danvers-ancienne-prison/index.html",
       "city_id": "carpentras",
       "city": "Carpentras",
