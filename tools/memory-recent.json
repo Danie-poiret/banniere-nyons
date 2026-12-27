@@ -4442,6 +4442,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/cinema-pathe-madeleine-marseille-histoire-souvenirs/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-27",
+      "title": "Marseille : le Ciné-Madeleine, du flipper dans l'entrée aux séances à 2 francs, toute une histoire depuis 1938",
+      "summary": "Redécouvre le cinéma Pathé Madeleine à Marseille, ouvert en 1938, son immense salle, ses places à deux francs et les souvenirs des anciens spectateurs.",
+      "image": {
+        "src": "/assets/photos/cinema-pathe-madeleine-marseille-avenue-foch.webp",
+        "alt": "Façade arrondie du cinéma Pathé Madeleine, construit en 1938 par Eugène Chirié, avenue du Maréchal-Foch à Marseille.",
+        "width": "640",
+        "height": "480"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/cours-belsunce-marseille-1955/index.html",
       "city_id": "marseille",
       "city": "Marseille",
