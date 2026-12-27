@@ -3797,6 +3797,21 @@
       }
     },
     {
+      "path": "Ile-de-France/Paris/Paris/anciennes-boucheries-chevalines-paris-13/index.html",
+      "city_id": "paris",
+      "city": "Paris",
+      "department": "Paris — département 75",
+      "datePublished": "2026-12-27",
+      "title": "Paris 13ᵉ : les anciennes boucheries chevalines, de la Fontaine-à-Mulard à la Butte-aux-Cailles",
+      "summary": "Retrouve les anciennes boucheries chevalines du 13ᵉ arrondissement de Paris, leurs commerçants, leurs adresses et les souvenirs authentiques des habitants.",
+      "image": {
+        "src": "/assets/photos/ancienne-boucherie-chevaline-paris-13.webp",
+        "alt": "Ancienne devanture rouge de boucherie chevaline avec enseigne à tête de cheval, comptoir ouvert et automobile au premier plan.",
+        "width": "520",
+        "height": "590"
+      }
+    },
+    {
       "path": "Ile-de-France/Paris/Paris/beaubourg-paris-chantier-annees-1970/index.html",
       "city_id": "paris",
       "city": "Paris",
