@@ -6392,6 +6392,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Carpentras/ancien-internat-lycee-victor-hugo-carpentras/index.html",
+      "city_id": "carpentras",
+      "city": "Carpentras",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-28",
+      "title": "Carpentras : l'ancien internat du lycée Victor-Hugo, ses 90 lits, ses pionnes et les souvenirs des pensionnaires",
+      "summary": "Redécouvre l'ancien internat du lycée Victor-Hugo à Carpentras, ses dortoirs de 90 lits, ses surveillantes, ses cours et les souvenirs des pensionnaires.",
+      "image": {
+        "src": "/assets/photos/ancien-dortoir-internat-lycee-victor-hugo-carpentras.webp",
+        "alt": "Ancien dortoir de l'école supérieure de jeunes filles de Carpentras, futur lycée Victor-Hugo, avec ses rangées de lits en fer.",
+        "width": "590",
+        "height": "387"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Carpentras/ancienne-usine-platrieres-velodrome-moulin/index.html",
       "city_id": "carpentras",
       "city": "Carpentras",
