@@ -4607,6 +4607,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/grande-brasserie-du-chapitre-marseille/index.html",
+      "city_id": "marseille",
+      "city": "Marseille",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2026-12-30",
+      "title": "Marseille : la Grande Brasserie du Chapitre, la famille Pons et les souvenirs des Danaïdes",
+      "summary": "Redécouvre la Grande Brasserie du Chapitre à Marseille, la famille Pons, les bières Velten, les Danaïdes et les anciens commerces des Réformés.",
+      "image": {
+        "src": "/assets/photos/grande-brasserie-chapitre-reformes-marseille-autrefois.webp",
+        "alt": "Ancienne carte postale de la Grande Brasserie du Chapitre à Marseille, sa terrasse bondée et l'église des Réformés.",
+        "width": "1050",
+        "height": "705"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/grands-magasins-paris-marseille-rue-de-rome/index.html",
       "city_id": "marseille",
       "city": "Marseille",
