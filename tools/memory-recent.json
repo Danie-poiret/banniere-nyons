@@ -6647,6 +6647,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Carpentras/palais-justice-carpentras-ancien-palais-episcopal/index.html",
+      "city_id": "carpentras",
+      "city": "Carpentras",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-30",
+      "title": "Carpentras : l'ancien palais épiscopal, le palais de justice et les commerces de la place du Palais",
+      "summary": "Découvre l'histoire du palais de justice de Carpentras, construit en 1640, ses décors italiens et les anciens commerces de la place du Palais.",
+      "image": {
+        "src": "/assets/photos/ancienne-place-palais-banque-chaix-carpentras.webp",
+        "alt": "Ancienne Banque Chaix, salon de coiffure et commerces de la place du Palais à Carpentras",
+        "width": "610",
+        "height": "512"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Carpentras/piscine-couverte-carpentras-1931/index.html",
       "city_id": "carpentras",
       "city": "Carpentras",
