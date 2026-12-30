@@ -1952,6 +1952,21 @@
       }
     },
     {
+      "path": "Hauts-de-France/Nord/Lille/grand-chagnot-lille-place-gare/index.html",
+      "city_id": "lille",
+      "city": "Lille",
+      "department": "Nord",
+      "datePublished": "2026-12-30",
+      "title": "Lille autrefois : le Grand Chagnot, l'Olympic et les anciens cafés de la place de la Gare",
+      "summary": "Retrouve l'histoire du Grand Chagnot à Lille, des anciens cafés de la place de la Gare et de la naissance des 3 Brasseurs en 1986.",
+      "image": {
+        "src": "/assets/photos/grand-chagnot-lille-place-gare-annees-1970.webp",
+        "alt": "Ancienne brasserie du Grand Chagnot à Lille avec les autobus orange et blanc",
+        "width": "736",
+        "height": "477"
+      }
+    },
+    {
       "path": "Hauts-de-France/Nord/Lille/grand-place-lille-tramways-furet-du-nord/index.html",
       "city_id": "lille",
       "city": "Lille",
