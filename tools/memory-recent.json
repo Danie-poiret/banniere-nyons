@@ -5702,6 +5702,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/creche-notre-dame-des-doms-avignon/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-30",
+      "title": "Avignon : l'histoire de la crèche de Notre-Dame des Doms et de ses anciens santons en cire",
+      "summary": "Découvre l'histoire de la crèche de Notre-Dame des Doms à Avignon, ses anciens santons en cire, les Carmélites et les traditions de Noël provençales.",
+      "image": {
+        "src": "/assets/photos/creche-noel-notre-dame-des-doms-avignon.webp",
+        "alt": "Ancienne crèche de Notre-Dame des Doms à Avignon avec ses santons historiques en cire et ses Rois mages costumés",
+        "width": "1020",
+        "height": "716"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/croix-des-oiseaux-avignon-histoire-mjc-commerces-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
