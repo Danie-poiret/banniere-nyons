@@ -5702,6 +5702,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/ecole-rue-thiers-avignon-histoire-souvenirs/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2026-12-30",
+      "title": "Avignon : l'école de la rue Thiers, de Monsieur Bertrand à Paul Puaux, souvenirs des anciens élèves",
+      "summary": "Redécouvre l'ancienne école Thiers d'Avignon, ses instituteurs, Paul Puaux, les bonbons Royer et les souvenirs des élèves depuis les années 1950.",
+      "image": {
+        "src": "/assets/photos/avignon-ecole-rue-thiers-classe-monsieur-bertrand-1951-1952.webp",
+        "alt": "Photographie de classe de l'école de la rue Thiers à Avignon, avec Monsieur Bertrand, année scolaire 1951-1952.",
+        "width": "750",
+        "height": "535"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/eglise-sacre-coeur-avignon-rotondes-histoire-souvenirs/index.html",
       "city_id": "avignon",
       "city": "Avignon",
