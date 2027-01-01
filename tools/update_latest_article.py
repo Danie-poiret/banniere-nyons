@@ -86,8 +86,8 @@ def update(root):
         file = Path(directory) / 'index.html'
         page = Page(file.read_text(encoding='utf-8'))
         path = '/' + file.parent.relative_to(root).as_posix() + '/'
-        # Keep memory stories in their sections, except explicitly selected Nyons stories.
-        if path.startswith(('/Provence-Alpes-Cote-dAzur/', '/Auvergne-Rhone-Alpes/', '/Hauts-de-France/', '/Ile-de-France/')) and not (path.startswith('/Auvergne-Rhone-Alpes/Drome/Nyons/') and path in included_paths):
+        # Keep memory stories in their sections, except explicitly selected stories.
+        if path.startswith(('/Provence-Alpes-Cote-dAzur/', '/Auvergne-Rhone-Alpes/', '/Hauts-de-France/', '/Ile-de-France/')) and path not in included_paths:
             continue
         if path in secondary_paths or path in excluded_paths:
             continue

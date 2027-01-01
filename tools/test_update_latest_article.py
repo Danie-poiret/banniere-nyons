@@ -55,6 +55,25 @@ class NyonsHomepageTest(unittest.TestCase):
             update(root)
             self.assertEqual((root/'index.html').read_text(encoding='utf-8'),result)
 
+
+    def test_explicit_memory_selection_does_not_include_other_cities(self):
+        test_parent=Path(__file__).resolve().parent
+        with tempfile.TemporaryDirectory(dir=test_parent) as directory:
+            root=Path(directory);(root/'tools').mkdir()
+            selected='/Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/oxydium/'
+            ignored='/Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/unselected/'
+            local='/Histoire-Geo/nyons-histoire/'
+            (root/'tools/home-editorial-updates.json').write_text(json.dumps({'included_paths':[selected]}),encoding='utf8')
+            (root/'index.html').write_text('<header>Conserver</header><!-- HOME_LATEST_START -->Ancien<!-- HOME_LATEST_END --><footer>Conserver</footer>',encoding='utf8')
+            for path,title,date in [(selected,'Oxydium à Aix','2027-01-02'),(ignored,'Souvenir avignonnais','2027-01-03'),(local,'Histoire de Nyons','2027-01-01')]:
+                self.write_article(root,path,title,date)
+            (root/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://www.vivreanyons.fr'+p+'</loc></url>' for p in [local,selected,ignored])+'</urlset>',encoding='utf8')
+            update(root);result=(root/'index.html').read_text(encoding='utf8')
+            self.assertIn(selected,result);self.assertIn(local,result);self.assertNotIn(ignored,result)
+            self.assertEqual(result.count('class="home-latest-card"'),2)
+            self.assertTrue(result.startswith('<header>Conserver</header>'));self.assertTrue(result.endswith('<footer>Conserver</footer>'))
+            update(root);self.assertEqual((root/'index.html').read_text(encoding='utf8'),result)
+
     @staticmethod
     def write_article(root,path,title,date):
         file=root/path.strip('/')/'index.html';file.parent.mkdir(parents=True)

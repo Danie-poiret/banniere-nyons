@@ -4262,6 +4262,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/oxydium-aix-en-provence-discotheque-histoire-souvenirs/index.html",
+      "city_id": "aix-en-provence",
+      "city": "Aix-en-Provence",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2027-01-01",
+      "title": "Aix-en-Provence : l'Oxydium aux Milles, de son ouverture en 1973 aux dernières nuits de 1993, le be-bop et les pizzas de Tan",
+      "summary": "Retrouve l'histoire de l'Oxydium aux Milles depuis 1973, ses anciens patrons, le be-bop, les pizzas de Tan et les souvenirs des discothèques aixoises.",
+      "image": {
+        "src": "/assets/photos/oxydium-aix-les-milles-ancienne-discotheque.webp",
+        "alt": "Intérieur de l'ancienne discothèque Oxydium aux Milles avec ses banquettes capitonnées, ses éclairages dorés et son grand comptoir.",
+        "width": "1564",
+        "height": "1006"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/palais-justice-aix-en-provence-place-verdun-histoire-souvenirs/index.html",
       "city_id": "aix-en-provence",
       "city": "Aix-en-Provence",
