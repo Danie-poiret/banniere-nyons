@@ -6452,6 +6452,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/rue-paillasserie-avignon-histoire/index.html",
+      "city_id": "avignon",
+      "city": "Avignon",
+      "department": "Vaucluse",
+      "datePublished": "2027-01-01",
+      "title": "Avignon : la rue de la Paillasserie, plus de 500 ans d'histoire et de souvenirs",
+      "summary": "Découvre l'histoire de la rue de la Paillasserie à Avignon, citée dès 1508, son ancien nom Alphonse-Gent et les souvenirs de ses habitants.",
+      "image": {
+        "src": "/assets/photos/rue-paillasserie-avignon-intra-muros.webp",
+        "alt": "Rue de la Paillasserie à Avignon avec ses anciennes façades et sa rigole centrale.",
+        "width": "452",
+        "height": "604"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/rue-teinturiers-avignon-roues-anciens-commerces/index.html",
       "city_id": "avignon",
       "city": "Avignon",
