@@ -17,6 +17,21 @@
       }
     },
     {
+      "path": "Auvergne-Rhone-Alpes/Drome/Nyons/ancien-train-nyons-pierrelatte/index.html",
+      "city_id": "nyons",
+      "city": "Nyons",
+      "department": "Drôme",
+      "datePublished": "2027-01-01",
+      "title": "Nyons : l'ancien train de Pierrelatte, 54 ans d'histoire ferroviaire et le dernier départ du 15 mars 1951",
+      "summary": "Redécouvre l'ancienne ligne ferroviaire Nyons-Pierrelatte, inaugurée en 1897, ses huit gares, ses locomotives et les souvenirs du dernier train de 1951.",
+      "image": {
+        "src": "/assets/photos/ancien-train-nyons-pierrelatte-locomotive-plm.webp",
+        "alt": "Cheminots devant une ancienne locomotive à vapeur PLM associée à la ligne ferroviaire Nyons-Pierrelatte.",
+        "width": "1023",
+        "height": "680"
+      }
+    },
+    {
       "path": "Auvergne-Rhone-Alpes/Drome/Nyons/college-roumanille-petit-train-souvenirs/index.html",
       "city_id": "nyons",
       "city": "Nyons",
