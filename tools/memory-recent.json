@@ -4157,6 +4157,21 @@
       }
     },
     {
+      "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/cathedrale-saint-sauveur-aix-en-provence-histoire-souvenirs/index.html",
+      "city_id": "aix-en-provence",
+      "city": "Aix-en-Provence",
+      "department": "Bouches-du-Rhône",
+      "datePublished": "2027-01-01",
+      "title": "Aix-en-Provence : la cathédrale Saint-Sauveur, le coiffeur Galtier et les souvenirs de la place de l'Université",
+      "summary": "Découvre l'histoire de la cathédrale Saint-Sauveur à Aix-en-Provence, son baptistère, le Buisson ardent et les souvenirs du quartier et du coiffeur Galtier.",
+      "image": {
+        "src": "/assets/photos/cathedrale-saint-sauveur-aix-en-provence-ancienne-carte-postale.webp",
+        "alt": "Ancienne carte postale de la cathédrale Saint-Sauveur à Aix-en-Provence avec ses automobiles et les commerces de la place de l'Université.",
+        "width": "507",
+        "height": "732"
+      }
+    },
+    {
       "path": "Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/cinema-rex-aix-en-provence-cours-mirabeau-histoire/index.html",
       "city_id": "aix-en-provence",
       "city": "Aix-en-Provence",
