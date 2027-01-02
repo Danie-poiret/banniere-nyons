@@ -257,3 +257,10 @@ Le propriétaire confirme : « mon dernier texte, c’est ma façon d’écrire,
 Employer le tutoiement et la voix de Papy Chris : des mots courants, des détails précis, des phrases de longueurs variées, des questions naturelles et des conseils francs. Raconter à partir des gestes et des choses : le panier du marché, le Picodon, le pain à tartiner, le troupeau, la traite, le moulage, le salage. Les phrases courtes apportent leur information (« Prévois du pain pour tartiner »), sans devenir un tic répété. L’humour reste discret.
 
 Conserver les adresses, les noms utiles, les horaires, les réserves et les nuances ; intégrer les liens internes et les tableaux quand ils aident à choisir ou à préparer une sortie. Éviter les envolées publicitaires, les transitions toutes faites, les répétitions de mots-clés et les conclusions automatiques. Ne pas inventer d’expérience personnelle, d’anecdote ou de renseignement pour imiter cette voix. Les articles déjà validés et fournis pour publication gardent leur texte, sauf réécriture demandée.
+
+
+## Accueil — rappel impératif du 1er janvier 2027
+
+Le propriétaire confirme : ne pas afficher les articles de Mémoire de France qui ne parlent pas de Nyons dans le bloc des derniers articles de l’accueil. Les récits d’Aix-en-Provence, Avignon, Marseille et des autres villes restent dans leurs rubriques et leurs index. Un récit consacré à Nyons peut rester admissible.
+
+Conserver cette exclusion pour les prochains textes, même lorsque le pack SEO fourni contient « Accueil », « Publication prévue : Accueil » ou un « Extrait pour l’accueil ». Ces mentions standard ne remplacent pas cette consigne. Ne pas ajouter de récit hors Nyons aux included_paths ; la sélection manuelle ne doit pas contourner le filtre du générateur.

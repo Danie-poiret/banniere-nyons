@@ -19,6 +19,8 @@ class NyonsHomepageTest(unittest.TestCase):
             ('/restaurants-de-nyons/restaurant-curnier/', 'Un restaurant à Curnier près de Nyons', False),
             ('/souvenirs-lyon/', 'Souvenirs de Lyon | Vivre à Nyons', False),
             ('/a-faire-autour-de-Nyons/Vinsobres/', 'Vinsobres, autour de Nyons', False),
+            ('/Grand-Est/Bas-Rhin/Strasbourg/wery/', 'Wery à Strasbourg, souvenirs partagés à Nyons', False),
+            ('/Auvergne-Rhone-Alpes/Drome/Nyons/ancien-train/', 'Le train de Nyons', True),
         ]
         for path, title, expected in examples:
             with self.subTest(path=path):
@@ -60,24 +62,37 @@ class NyonsHomepageTest(unittest.TestCase):
         test_parent=Path(__file__).resolve().parent
         with tempfile.TemporaryDirectory(dir=test_parent) as directory:
             root=Path(directory);(root/'tools').mkdir()
-            selected='/Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/oxydium/'
+            outside=[
+                '/Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Aix-en-Provence/oxydium/',
+                '/Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/paillasserie/',
+                '/Provence-Alpes-Cote-dAzur/Bouches-du-Rhone/Marseille/cagole/',
+                '/Hauts-de-France/Nord/Lille/chagnot/',
+                '/Ile-de-France/Paris/Paris/samaritaine/',
+                '/Grand-Est/Bas-Rhin/Strasbourg/wery/',
+                '/souvenirs/ancien-magasin-marseille/',
+            ]
             ignored='/Provence-Alpes-Cote-dAzur/Vaucluse/Avignon/unselected/'
             local='/Histoire-Geo/nyons-histoire/'
-            (root/'tools/home-editorial-updates.json').write_text(json.dumps({'included_paths':[selected]}),encoding='utf8')
+            nyons_memory='/Auvergne-Rhone-Alpes/Drome/Nyons/ancien-train/'
+            (root/'tools/home-editorial-updates.json').write_text(json.dumps({'included_paths':outside+[nyons_memory]}),encoding='utf8')
             (root/'index.html').write_text('<header>Conserver</header><!-- HOME_LATEST_START -->Ancien<!-- HOME_LATEST_END --><footer>Conserver</footer>',encoding='utf8')
-            for path,title,date in [(selected,'Oxydium à Aix','2027-01-02'),(ignored,'Souvenir avignonnais','2027-01-03'),(local,'Histoire de Nyons','2027-01-01')]:
+            for path,title,date in [(ignored,'Souvenir avignonnais','2027-01-03'),(local,'Histoire de Nyons','2027-01-01'),(nyons_memory,'Le train de Nyons','2027-01-01')]:
                 self.write_article(root,path,title,date)
-            (root/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://www.vivreanyons.fr'+p+'</loc></url>' for p in [local,selected,ignored])+'</urlset>',encoding='utf8')
+            for path in outside:
+                self.write_article(root,path,'Marseille autrefois | Vivre à Nyons','2027-01-04',section='Mémoire de France')
+            (root/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://www.vivreanyons.fr'+p+'</loc></url>' for p in [local,nyons_memory,ignored]+outside)+'</urlset>',encoding='utf8')
             update(root);result=(root/'index.html').read_text(encoding='utf8')
-            self.assertIn(selected,result);self.assertIn(local,result);self.assertNotIn(ignored,result)
+            for path in outside:self.assertNotIn(path,result)
+            self.assertIn(local,result);self.assertIn(nyons_memory,result);self.assertNotIn(ignored,result)
             self.assertEqual(result.count('class="home-latest-card"'),2)
             self.assertTrue(result.startswith('<header>Conserver</header>'));self.assertTrue(result.endswith('<footer>Conserver</footer>'))
             update(root);self.assertEqual((root/'index.html').read_text(encoding='utf8'),result)
 
     @staticmethod
-    def write_article(root,path,title,date):
+    def write_article(root,path,title,date,section=None):
         file=root/path.strip('/')/'index.html';file.parent.mkdir(parents=True)
         item={'@type':'Article','headline':title,'description':'Une histoire locale.','datePublished':date,'dateModified':date,'image':'/assets/local.webp'}
+        if section:item['articleSection']=section
         file.write_text('<img src="/assets/local.webp" alt="Photo locale"><script type="application/ld+json">'+json.dumps(item)+'</script>',encoding='utf-8')
 
 

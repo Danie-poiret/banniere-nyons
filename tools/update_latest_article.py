@@ -15,6 +15,15 @@ from urllib.parse import urlsplit, unquote
 import xml.etree.ElementTree as ET
 
 
+MEMORY_REGION_PREFIXES = tuple('/' + region.casefold() + '/' for region in (
+    'Auvergne-Rhone-Alpes', 'Bourgogne-Franche-Comte', 'Bretagne',
+    'Centre-Val-de-Loire', 'Corse', 'Grand-Est', 'Hauts-de-France',
+    'Ile-de-France', 'Normandie', 'Nouvelle-Aquitaine', 'Occitanie',
+    'Pays-de-la-Loire', 'Provence-Alpes-Cote-dAzur',
+))
+NYONS_MEMORY_PREFIX = '/auvergne-rhone-alpes/drome/nyons/'
+
+
 class Page(HTMLParser):
     def __init__(self, source):
         super().__init__(convert_charrefs=True)
@@ -55,9 +64,9 @@ def objects(value):
 
 def is_nyons_article(path, headline):
     """Only identify the article's subject, never a Nyons mention in its body."""
-    if path.casefold().startswith('/auvergne-rhone-alpes/drome/nyons/'):
+    if path.casefold().startswith(NYONS_MEMORY_PREFIX):
         return True
-    if path.casefold().startswith(('/provence-alpes-cote-dazur/', '/auvergne-rhone-alpes/', '/a-faire-autour-de-nyons/', '/restaurants-autour-nyons/')):
+    if path.casefold().startswith(MEMORY_REGION_PREFIXES + ('/a-faire-autour-de-nyons/', '/restaurants-autour-nyons/')):
         return False
     # A site's name at the end of a title is not the article's location.
     subject = re.split(r'\s*[|–—]\s*Vivre\s+à\s+Nyons\b', html.unescape(headline), flags=re.I)[0]
@@ -86,8 +95,11 @@ def update(root):
         file = Path(directory) / 'index.html'
         page = Page(file.read_text(encoding='utf-8'))
         path = '/' + file.parent.relative_to(root).as_posix() + '/'
-        # Keep memory stories in their sections, except explicitly selected stories.
-        if path.startswith(('/Provence-Alpes-Cote-dAzur/', '/Auvergne-Rhone-Alpes/', '/Hauts-de-France/', '/Ile-de-France/')) and path not in included_paths:
+        # An inclusion cannot override the owner's exclusion of memory stories
+        # about other towns. Selected Nyons stories remain eligible.
+        if path.casefold().startswith(MEMORY_REGION_PREFIXES) and not (
+            path.casefold().startswith(NYONS_MEMORY_PREFIX) and path in included_paths
+        ):
             continue
         if path in secondary_paths or path in excluded_paths:
             continue
@@ -103,6 +115,10 @@ def update(root):
                 continue
             headline, description = item.get('headline'), item.get('description')
             if not headline or not description or not (path in included_paths or is_nyons_article(path, headline)):
+                continue
+            sections = item.get('articleSection', [])
+            sections = sections if isinstance(sections, list) else [sections]
+            if any('mémoire de france' in str(section).casefold() for section in sections) and not is_nyons_article(path, headline):
                 continue
             images = item.get('image', [])
             images = images if isinstance(images, list) else [images]
